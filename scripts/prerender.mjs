@@ -179,7 +179,10 @@ async function main() {
 
       const KEEP = new Set(['SCRIPT', 'STYLE', 'LINK', 'NOSCRIPT', 'TEMPLATE'])
       for (const child of [...document.body.children]) {
-        if (child !== rootEl && !KEEP.has(child.tagName)) child.remove()
+        if (child === rootEl || KEEP.has(child.tagName)) continue
+        // Static markup from index.html meant to ship (e.g. the Metricool pixel).
+        if (child.hasAttribute('data-prerender-keep')) continue
+        child.remove()
       }
     })
 
