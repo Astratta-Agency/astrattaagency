@@ -117,6 +117,9 @@ import bilingualSiteQueryCount from '@/assets/blog/bilingual-customers-one-langu
 import productPhotosCover from '@/assets/blog/product-photos-no-reach-dallas-cover.webp'
 import productPhotosStillCatalog from '@/assets/blog/product-photos-no-reach-dallas-still-catalog.webp'
 import productPhotosShareRipple from '@/assets/blog/product-photos-no-reach-dallas-share-ripple.webp'
+import fasterAiCover from '@/assets/blog/faster-ai-model-dallas-first-reply-cover.webp'
+import fasterAiFirstReply from '@/assets/blog/faster-ai-model-dallas-first-reply-first-reply-race.webp'
+import fasterAiRightSize from '@/assets/blog/faster-ai-model-dallas-first-reply-right-size-tool.webp'
 export type AuthorId = keyof typeof AUTHORS
 
 export type ResolvedAuthor = { name: string; role: string }
@@ -5739,6 +5742,215 @@ export const BLOG_POSTS: BlogPostSource[] = [
         {
           kind: 'paragraph',
           text: 'Si tienes un [restaurante](/industries/restaurants) o cualquier negocio donde el trabajo pasa frente a ti, empieza esta semana con el paso uno. Si quieres saber dónde más está perdiendo gente tu presencia en internet, el [Growth Score](/growth-score) es gratis: 12 preguntas, cuatro minutos. Si quieres que una persona revise tus redes, tu sitio web y tu perfil de Google y te diga qué arreglar primero, el [Diagnóstico](/diagnostic) cuesta $297, dura siete días y es una revisión humana con un entregable real.',
+        },
+      ],
+    },
+  },
+  {
+    slug: { en: 'faster-ai-model-dallas-first-reply', es: 'modelo-ia-mas-rapido-primera-respuesta-dallas' },
+    title: { en: 'Anthropic’s new Sonnet 5.5 is faster and cheaper per task. What a Dallas business should check this week', es: 'El nuevo Sonnet 5.5 de Anthropic es más rápido y barato por tarea. Qué debe revisar esta semana un negocio de Dallas' },
+    excerpt: { en: 'Anthropic says its new model answers 30% faster at up to 30% lower cost per task. For Dallas–Fort Worth businesses that reply to customers with AI, the real question is where AI already talks to your leads, and how fast it answers.', es: 'Anthropic dice que su nuevo modelo responde 30 % más rápido y cuesta hasta 30 % menos por tarea. Para negocios de Dallas–Fort Worth que atienden clientes con IA, la pregunta real es dónde ya habla la IA con tus prospectos y qué tan rápido responde.' },
+    category: 'digital-marketing',
+    publishedAt: '2026-12-01',
+    readingTime: { en: '5 min read', es: '5 min de lectura' },
+    coverGradient: 'from-primary/20 to-secondary/20',
+    coverVariant: 'insight',
+    coverImage: fasterAiCover,
+    coverAlt: { en: 'A single thin line crosses a pale field and passes through a small orange gate, leaving a short trail of soft light behind it.', es: 'Una sola línea fina cruza un fondo claro y atraviesa una pequeña puerta naranja, dejando tras de sí un breve rastro de luz suave.' },
+    author: 'hisbelis',
+    metaTitle: { en: 'Faster AI, Lower Cost: A Dallas Owner’s Check | Astratta', es: 'IA más rápida y barata: guía para Dallas | Astratta' },
+    metaDescription: { en: 'Anthropic’s Sonnet 5.5 promises faster replies at lower cost per task. Three checks a Dallas business can run this week to see if its AI helps win leads.', es: 'Anthropic lanzó Sonnet 5.5, más rápido y con menor costo por tarea. Tres revisiones que un negocio de Dallas puede hacer esta semana para ver si su IA rinde.' },
+    body: {
+      en: [
+        {
+          kind: 'paragraph',
+          text: 'On September 28, 2026, Anthropic released Claude Sonnet 5.5, an AI model that software vendors can build into receptionists, website chat and auto-reply tools. Anthropic says it produces output more than 30% faster than Sonnet 5 and lowers the cost per task by up to 30%. For a Dallas business that answers customers with AI, that only matters if you know where AI is already talking to your customers.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'The saving comes from the model using fewer tokens and fewer tool calls per job, not from lower list prices; per-token prices did not change. These figures are Anthropic’s own, and an outside test by Artificial Analysis found that at the highest effort setting a task cost about 50% more than on Sonnet 5. So “cheaper” depends on how your tool is set up. Anthropic positions Sonnet 5.5 as a faster, lower-cost companion to Opus 5.5 for well-scoped everyday work, with Opus still ahead on complex, open-ended tasks (reported by TechCrunch and SiliconANGLE).',
+        },
+        {
+          kind: 'heading',
+          text: 'Why this matters in Dallas–Fort Worth',
+        },
+        {
+          kind: 'paragraph',
+          text: 'A homeowner in Plano with a leaking roof does not message one contractor. They message three, and **the first business that answers in a useful way has the advantage.** Speed of reply is the oldest rule in local services, and AI replies are now fast enough to meet it at 8 p.m. on a Tuesday, when your crew is off and your phone is face down on the counter.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'But a faster model does not fix a slow business. If your auto-reply asks five questions before it books anything, or your missed-call text leads nowhere, a better model just delivers the same dead end sooner. We covered the same leak in [missed calls and lost jobs](/blog/missed-calls-lost-jobs-dfw). The model is the engine; the path from first message to booked job is the road.',
+        },
+        {
+          kind: 'image',
+          variant: 'clarity',
+          caption: 'A fast reply only wins if it leads somewhere.',
+          src: fasterAiFirstReply,
+          alt: 'Two thin lines race across a pale field toward a gap; the faster one reaches a small orange door and passes through, while the other stops against a wall.',
+        },
+        {
+          kind: 'heading',
+          text: '1. List every place AI already talks to your customers',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Open a note and write down each point where software answers a customer for you: the chat on your website, the text that goes out after a missed call, the replies to Google reviews, the booking bot on Instagram, the email drafts your team writes with an assistant. Most owners find two or three they had forgotten they switched on.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Next to each one, write who supplies it: you, an agency or a software vendor. **You can only improve the AI replies you know exist.** This list also tells you who to call in step two.',
+        },
+        {
+          kind: 'heading',
+          text: '2. Ask each vendor three questions',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Send the same short message to each vendor, or to whoever set the tool up. First: which AI model does this run on today? Second: has it moved to Sonnet 5.5 or a newer model, and if not, is that planned? Third: how does my bill change if it does?',
+        },
+        {
+          kind: 'paragraph',
+          text: '**A vendor who cannot answer the first question in one sentence is telling you how closely the tool is being watched.** The third question carries the most weight, because the savings Anthropic describes come from fewer tokens and tool calls, not lower per-token prices. Many vendors charge a flat monthly fee, so the saving may stay with them. That is fine, as long as your replies get faster and better. Ask for that answer in writing.',
+        },
+        {
+          kind: 'heading',
+          text: '3. Time your own first reply',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Tonight, after closing, send your business a test message from your own phone through each channel: the website chat, a text to your business line, a direct message. Write down how many minutes pass before a useful answer arrives, and whether that answer moves toward a booking or just says thanks.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**The time to a useful first reply is the one number that tells you whether any model change helped.** Repeat the test one week after a vendor switches models, at the same hour and with the same message. Keep a two-column note, before and after, and put the monthly bill next to it. If the time did not drop, or the replies got longer and vaguer, ask them to change it back.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'One more check while you are at it: for price quotes, emergencies and anything unusual, the AI should hand the conversation to a person and say so. A fast wrong answer costs more than a slow right one.',
+        },
+        {
+          kind: 'image',
+          variant: 'proof',
+          caption: 'Match the tool to the job: everyday replies do not need the biggest engine.',
+          src: fasterAiRightSize,
+          alt: 'A large heavy gear sits idle at the edge of a pale field while a small, quick orange gear turns the work in the center, driving a thin line forward.',
+        },
+        {
+          kind: 'heading',
+          text: 'What to ignore',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Ignore anyone who says you must always use the biggest, most expensive model. Anthropic itself says Opus 5.5 still leads on complex, open-ended work and describes Sonnet 5.5 as suited to well-scoped everyday tasks. Replying to a lead, confirming an appointment and following up on a quote are exactly that. **For a business answering customers, a model that is fast and well instructed matters more than one that is bigger.**',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Ignore the benchmark charts too. The headline score Anthropic published for Sonnet 5.5 measures coding, which is not what your front desk does. Do not switch vendors over a model name; switch only if replies stay slow after the setup is fixed. And treat the launch figures as Anthropic’s claims until your own test shows the same.',
+        },
+        {
+          kind: 'quote',
+          text: 'A faster model only helps if your first reply leads somewhere.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'If you want to see where else your leads leak between the first message and the booked job, the [Growth Score](/growth-score) is free: 12 questions, about four minutes. If you want a person to look at your replies, forms and follow-up and tell you what to fix first, that is the [Diagnostic](/diagnostic): $297, seven days, reviewed by a human. And if you would rather have the replies and follow-up built and run for you, see our [Systems](/systems).',
+        },
+      ],
+      es: [
+        {
+          kind: 'paragraph',
+          text: 'El 28 de septiembre de 2026, Anthropic lanzó Claude Sonnet 5.5, un modelo de inteligencia artificial que los proveedores de software pueden integrar en recepcionistas, chats web y respuestas automáticas. Según Anthropic, genera respuestas más de 30 % más rápido que Sonnet 5 y reduce hasta 30 % el costo por tarea. Para un negocio de Dallas que atiende clientes con IA, eso solo importa si sabes dónde habla ya la IA con tus clientes.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'El ahorro viene de que el modelo usa menos tokens y menos llamadas a herramientas por trabajo, no de precios de lista más bajos: el precio por token no cambió. Las cifras son de la propia Anthropic, y una prueba externa de Artificial Analysis encontró que, con el ajuste de esfuerzo más alto, una tarea costaba cerca de 50 % más que con Sonnet 5. Es decir, “más barato” depende de cómo esté configurada tu herramienta. Anthropic presenta Sonnet 5.5 como el complemento más rápido y económico de Opus 5.5 para trabajo diario bien acotado; Opus sigue por delante en tareas complejas y abiertas (según TechCrunch y SiliconANGLE).',
+        },
+        {
+          kind: 'heading',
+          text: 'Por qué importa en Dallas–Fort Worth',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Un dueño de casa en Plano con una gotera no le escribe a un solo contratista: le escribe a tres, y **el primer negocio que responde algo útil lleva ventaja.** La rapidez de respuesta es la regla más vieja de los servicios locales, y hoy una respuesta de IA llega a tiempo a las ocho de la noche de un martes, cuando tu cuadrilla ya se fue y tu teléfono está boca abajo en el mostrador.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Pero un modelo más rápido no arregla un negocio lento. Si tu respuesta automática hace cinco preguntas antes de agendar algo, o el mensaje tras una llamada perdida no lleva a ningún lado, un modelo mejor solo te entrega antes el mismo callejón sin salida. Ya hablamos de esa fuga en [llamadas perdidas y trabajos que se van](/es/blog/llamadas-perdidas-trabajos-dfw). El modelo es el motor; el camino del primer mensaje a la cita agendada es la carretera.',
+        },
+        {
+          kind: 'image',
+          variant: 'clarity',
+          caption: 'Una respuesta rápida solo gana si lleva a alguna parte.',
+          src: fasterAiFirstReply,
+          alt: 'Dos líneas finas corren sobre un fondo claro hacia una abertura; la más rápida llega a una pequeña puerta naranja y la cruza, mientras la otra se detiene contra un muro.',
+        },
+        {
+          kind: 'heading',
+          text: '1. Haz la lista de dónde ya habla la IA con tus clientes',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Abre una nota y anota cada punto donde un programa responde a un cliente por ti: el chat de tu sitio web, el texto que sale tras una llamada perdida, las respuestas a reseñas de Google, el bot de citas en Instagram, los borradores de correo que tu equipo escribe con un asistente. La mayoría de los dueños encuentra dos o tres que ya había olvidado que activó.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Junto a cada uno, anota quién lo provee: tú, una agencia o un proveedor de software. **Solo puedes mejorar las respuestas de IA cuya existencia conoces.** Esa lista también te dice a quién llamar en el paso dos.',
+        },
+        {
+          kind: 'heading',
+          text: '2. Hazle tres preguntas a cada proveedor',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Manda el mismo mensaje corto a cada proveedor, o a quien configuró la herramienta. Primera: ¿en qué modelo de IA corre esto hoy? Segunda: ¿ya pasó a Sonnet 5.5 o a uno más nuevo y, si no, está previsto? Tercera: ¿cómo cambia mi factura si lo hace?',
+        },
+        {
+          kind: 'paragraph',
+          text: '**Un proveedor que no puede responder la primera pregunta en una frase te está diciendo qué tan de cerca vigila la herramienta.** La tercera pregunta es la que más pesa, porque el ahorro que describe Anthropic viene de usar menos tokens y llamadas a herramientas, no de un precio por token más bajo. Muchos proveedores cobran una mensualidad fija, así que el ahorro puede quedarse con ellos. No es un problema, siempre que tus respuestas salgan más rápidas y mejores. Pide esa respuesta por escrito.',
+        },
+        {
+          kind: 'heading',
+          text: '3. Cronometra tu propia primera respuesta',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Esta noche, después de cerrar, escríbele a tu negocio desde tu celular por cada canal: el chat del sitio, un texto al número del negocio, un mensaje directo. Anota cuántos minutos pasan hasta que llega una respuesta útil, y si esa respuesta avanza hacia una cita o solo dice gracias.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**El tiempo hasta una primera respuesta útil es el único número que te dice si un cambio de modelo sirvió.** Repite la prueba una semana después de que el proveedor cambie de modelo, a la misma hora y con el mismo mensaje. Lleva una nota de dos columnas, antes y después, y pon al lado la factura del mes. Si el tiempo no bajó, o las respuestas se volvieron más largas y más vagas, pídele que lo regrese como estaba.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Una revisión más, ya que estás en eso: para cotizaciones, emergencias y cualquier caso raro, la IA debe pasar la conversación a una persona y decirlo. Una respuesta rápida y equivocada cuesta más que una lenta y correcta.',
+        },
+        {
+          kind: 'image',
+          variant: 'proof',
+          caption: 'Pon la herramienta a la medida del trabajo: las respuestas diarias no necesitan el motor más grande.',
+          src: fasterAiRightSize,
+          alt: 'Un engranaje grande y pesado queda quieto al borde de un fondo claro, mientras uno pequeño y ágil, naranja, mueve el trabajo en el centro y empuja una línea fina hacia adelante.',
+        },
+        {
+          kind: 'heading',
+          text: 'Qué ignorar',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Ignora a quien te diga que siempre debes usar el modelo más grande y caro. La propia Anthropic dice que Opus 5.5 sigue liderando en trabajo complejo y abierto, y describe a Sonnet 5.5 como adecuado para tareas diarias bien acotadas. Contestar a un prospecto, confirmar una cita y dar seguimiento a una cotización son justo eso. **Para un negocio que atiende clientes, importa más un modelo rápido y bien instruido que uno más grande.**',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Ignora también las gráficas de benchmarks. La cifra principal que Anthropic publicó para Sonnet 5.5 mide programación, que no es lo que hace tu recepción. No cambies de proveedor por el nombre de un modelo; hazlo solo si las respuestas siguen lentas después de arreglar la configuración. Y toma las cifras del lanzamiento como afirmaciones de Anthropic hasta que tu propia prueba muestre lo mismo.',
+        },
+        {
+          kind: 'quote',
+          text: 'Un modelo más rápido solo ayuda si tu primera respuesta lleva a alguna parte.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Si quieres ver dónde más se te fugan los prospectos entre el primer mensaje y la cita, el [Growth Score](/growth-score) es gratis: 12 preguntas, unos cuatro minutos. Si quieres que una persona revise tus respuestas, formularios y seguimiento y te diga qué arreglar primero, ese es el [Diagnóstico](/diagnostic): $297, siete días, revisado por un humano. Y si prefieres que las respuestas y el seguimiento los armemos y operemos nosotros, mira nuestros [Sistemas](/systems).',
         },
       ],
     },
