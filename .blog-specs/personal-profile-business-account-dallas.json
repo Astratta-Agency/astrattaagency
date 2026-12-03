@@ -1,0 +1,15 @@
+{
+  "cover": {
+    "concept": "A pale geometric house shape on a calm open field whose front wall is completely smooth, with no door and no opening, while a small accent-orange doorway outline floats just beside it in the air, waiting to be set into the wall."
+  },
+  "inline": [
+    {
+      "name": "doors-without-handles",
+      "concept": "A long row of identical tall doors in muted indigo, their faces smooth and without any handle, and only the last door in the row has a small accent-orange handle and stands slightly ajar with a soft warm glow at its edge."
+    },
+    {
+      "name": "dials-light-up",
+      "concept": "A calm panel of empty circular gauges in muted indigo arranged in a loose grid, all dark and still, except one gauge in the middle that lights up with a thin accent-orange needle pointing upward."
+    }
+  ]
+}

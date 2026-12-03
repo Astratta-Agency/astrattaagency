@@ -117,6 +117,9 @@ import bilingualSiteQueryCount from '@/assets/blog/bilingual-customers-one-langu
 import productPhotosCover from '@/assets/blog/product-photos-no-reach-dallas-cover.webp'
 import productPhotosStillCatalog from '@/assets/blog/product-photos-no-reach-dallas-still-catalog.webp'
 import productPhotosShareRipple from '@/assets/blog/product-photos-no-reach-dallas-share-ripple.webp'
+import personalProfileCover from '@/assets/blog/personal-profile-business-account-dallas-cover.webp'
+import personalProfileDoorsWithoutHandles from '@/assets/blog/personal-profile-business-account-dallas-doors-without-handles.webp'
+import personalProfileDialsLightUp from '@/assets/blog/personal-profile-business-account-dallas-dials-light-up.webp'
 export type AuthorId = keyof typeof AUTHORS
 
 export type ResolvedAuthor = { name: string; role: string }
@@ -5739,6 +5742,262 @@ export const BLOG_POSTS: BlogPostSource[] = [
         {
           kind: 'paragraph',
           text: 'Si tienes un [restaurante](/industries/restaurants) o cualquier negocio donde el trabajo pasa frente a ti, empieza esta semana con el paso uno. Si quieres saber dónde más está perdiendo gente tu presencia en internet, el [Growth Score](/growth-score) es gratis: 12 preguntas, cuatro minutos. Si quieres que una persona revise tus redes, tu sitio web y tu perfil de Google y te diga qué arreglar primero, el [Diagnóstico](/diagnostic) cuesta $297, dura siete días y es una revisión humana con un entregable real.',
+        },
+      ],
+    },
+  },
+  {
+    slug: { en: 'personal-profile-business-account-dallas', es: 'perfil-personal-cuenta-de-negocio-dallas' },
+    title: {
+      en: 'Your Dallas business posts from a personal profile, and customers can’t find the button to call',
+      es: 'Tu negocio en Dallas publica desde un perfil personal, y el cliente no encuentra el botón para llamarte',
+    },
+    excerpt: {
+      en: 'People see your posts, but nobody calls, and you can’t see a single number. Often the cause is a personal account doing a business’s job. Five fixes a Dallas–Fort Worth owner can make in one afternoon, and the number that proves they worked.',
+      es: 'La gente ve tus publicaciones, pero nadie llama, y no ves ni un solo número. Muchas veces la causa es una cuenta personal haciendo el trabajo de un negocio. Cinco arreglos que un dueño de Dallas–Fort Worth puede hacer en una tarde, y el número que prueba que funcionaron.',
+    },
+    category: 'web-conversion',
+    publishedAt: '2026-12-03',
+    readingTime: { en: '5 min read', es: '6 min de lectura' },
+    coverGradient: 'from-primary/20 to-secondary/20',
+    coverVariant: 'clarity',
+    coverImage: personalProfileCover,
+    coverAlt: {
+      en: 'A pale geometric house shape on a calm field whose front wall is smooth and has no door, while a small orange doorway outline floats just beside it, waiting to be set in place.',
+      es: 'Una casa geométrica clara sobre un fondo sereno, con la fachada lisa y sin puerta, mientras el contorno de una pequeña puerta naranja flota a su lado, esperando que la coloquen.',
+    },
+    author: 'hisbelis',
+    metaTitle: {
+      en: 'Personal Profile, No Call Button: A Dallas Fix | Astratta',
+      es: 'Perfil personal sin botón de llamar en Dallas | Astratta',
+    },
+    metaDescription: {
+      en: 'Dallas owners: posting from a personal Instagram or Facebook profile hides your contact buttons and stats. Five fixes for one afternoon and how to measure them.',
+      es: 'Dueños en Dallas: publicar desde un perfil personal de Instagram o Facebook esconde tus botones de contacto. Cinco arreglos para hoy y cómo medir el resultado.',
+    },
+    body: {
+      en: [
+        {
+          kind: 'paragraph',
+          text: 'Here is how owners put it: “People see my posts, but nobody calls. There’s no button, I can’t see any numbers, and it won’t even let me promote a post.” We hear it from restaurants, party rental companies and service businesses in Dallas and across DFW, and it showed up in two of our recent audits.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Both times, the cause took a minute to find and an afternoon to fix. The business was posting from a personal profile: a personal Instagram account, or a personal Facebook profile with the business name on it, instead of a professional account built for a business.',
+        },
+        { kind: 'heading', text: 'What actually causes it' },
+        {
+          kind: 'paragraph',
+          text: 'A personal profile is built for one person sharing their life with friends. It shows posts and a bio, and that’s all. **A personal profile has no front door: no Call button, no Email button, no directions, and no numbers telling you who is looking.** The customer who wants to book has to hunt for your phone number on their own, and most won’t bother.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Instagram keeps its business tools, like insights, contact buttons and the option to promote a post, on professional accounts. Facebook goes further: Meta’s rules say profiles are for individual people, and a business belongs on a Page. A business running on a personal Facebook profile isn’t only missing features; it is breaking the rules, and that can get the account restricted.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'It’s an easy mistake to make. Most small businesses start on the owner’s own account, the followers grow, and nobody ever goes back to change the setting.',
+        },
+        {
+          kind: 'image',
+          variant: 'clarity',
+          caption: 'Followers who can’t find the way in stay followers. The button is what turns them into calls.',
+          src: personalProfileDoorsWithoutHandles,
+          alt: 'A row of identical pale indigo doors with smooth faces and no handles; only one door at the end has a small orange handle and stands slightly open.',
+        },
+        { kind: 'heading', text: '1. Check which kind of account you have' },
+        {
+          kind: 'paragraph',
+          text: 'On Instagram, open your profile. If there is no Professional dashboard near the top and no Contact button next to Follow, it’s a personal account. On Facebook, look at how people connect with you: if they send friend requests, it’s a personal profile; a Page gets followers.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**Check from someone else’s phone, because what you see on your own profile isn’t what a customer sees.** Ask an employee or a relative to open your profile and tell you which buttons appear. Write down what’s missing.',
+        },
+        { kind: 'heading', text: '2. Switch your Instagram to a professional account' },
+        {
+          kind: 'paragraph',
+          text: 'Open your profile, tap the menu, go to Settings, then Account type and tools, and tap Switch to professional account. Choose Business and pick the category a customer would recognize, like Restaurant, Event Planner or Auto Dealer. The menu labels shift a little between app versions, but the path is the same.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**Switching keeps your followers and your posts; you don’t start over.** Two things to know before you tap. A professional account is public, so a private account becomes visible to everyone. And insights only count from the day you switch, so the sooner you do it, the sooner you have numbers.',
+        },
+        { kind: 'heading', text: '3. Give the business its own Facebook Page' },
+        {
+          kind: 'paragraph',
+          text: 'Keep your personal Facebook profile for your personal life. From it, create a Page for the business: open the menu, choose Pages, then Create, and add the name, the category and one sentence about what you sell and where. You stay the admin; the Page is where the business posts from now on.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Then invite the friends who are really customers to follow the Page, and share a post on your personal profile pointing to it. **Move the business, not the people: your friends can follow the Page in one tap.**',
+        },
+        { kind: 'heading', text: '4. Fill in the contact options and test every one' },
+        {
+          kind: 'paragraph',
+          text: 'On Instagram, go to Edit profile and open the contact options: phone, email, and an address if customers come to you. If you work at the customer’s home, leave the street address off and name your service area in the bio. On the Facebook Page, add the same phone, hours and website, and set the main button to Call, Send message or Book, whichever matches how you actually take jobs.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Then test it from a phone that isn’t yours: tap Call, tap Email, tap Directions. **A button that dials a disconnected number is worse than no button at all.** Use the same phone and hours you show on Google, so a customer gets one answer everywhere. If your Google listing still sends people nowhere, our post on [the missing website link](/blog/gbp-missing-website-link-dallas) is a ten-minute fix.',
+        },
+        { kind: 'heading', text: '5. Put both accounts in one free place, with a backup admin' },
+        {
+          kind: 'paragraph',
+          text: 'Meta Business Suite is free. It shows the Instagram account and the Facebook Page side by side, puts the messages from both in one inbox and lets you schedule posts. Connect both accounts there.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'While you’re in the settings, add a second person you trust as an admin. **If only one phone can get into the business account, the business doesn’t really own it.** We covered what happens when that phone is lost in [our post on depending on one platform](/blog/single-platform-dependency-dfw).',
+        },
+        { kind: 'heading', text: 'How to measure it' },
+        {
+          kind: 'paragraph',
+          text: 'Before the switch there is nothing to measure, and that is the point: a personal account gives you no numbers at all. **From day one, the number that matters is taps on your contact buttons, because each tap is a customer trying to reach you.**',
+        },
+        {
+          kind: 'paragraph',
+          text: 'On Instagram, open the Professional dashboard, then Insights, and look at profile activity: profile visits, and taps on your Call, Email and Directions buttons and your link. On Facebook, open the Page’s insights and look at the actions people took. Write both numbers down every Monday in a simple note.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Give it four weeks. The first week tells you the buttons work; four weeks tells you which button customers actually use, so you can put that one first. Count the messages too: new inquiries landing in the Meta Business Suite inbox are the switch doing its job.',
+        },
+        {
+          kind: 'image',
+          variant: 'insight',
+          caption: 'A personal account leaves you guessing. A professional one gives you a number to watch every Monday.',
+          src: personalProfileDialsLightUp,
+          alt: 'A calm panel of empty circular dials in muted indigo; one dial in the middle lights up with a thin orange needle, while the others stay dark.',
+        },
+        { kind: 'heading', text: 'What not to do' },
+        {
+          kind: 'paragraph',
+          text: 'Don’t open a brand-new business account and abandon the old one; you’ll lose the followers and posts you already built. Switch the account you have. **Don’t flip back and forth between personal and professional: each time you go back to personal, Instagram erases your insights.**',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Don’t buy followers to make the account look busy; they never tap a button. Don’t mix family photos into the business feed. And don’t delete your personal Facebook profile: you need it to manage the Page.',
+        },
+        {
+          kind: 'quote',
+          text: 'A customer can’t call a business that never gave them a button to tap.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'If your followers are already there, this is a one-afternoon fix: start with step one today. If you want to see where else your online presence loses people, the [Growth Score](/growth-score) is free: 12 questions, four minutes. If you want a person to go through your social accounts, your website and your Google profile and tell you what to fix first, the [Diagnostic](/diagnostic) is a $297, seven-day human review with a real deliverable.',
+        },
+      ],
+      es: [
+        {
+          kind: 'paragraph',
+          text: 'Así lo cuentan los dueños: “La gente ve mis publicaciones, pero nadie llama. No tengo botón, no veo ningún número y ni siquiera me deja promocionar una publicación.” Lo oímos de restaurantes, negocios de alquiler para fiestas y empresas de servicios en Dallas y todo DFW, y apareció en dos de nuestras auditorías recientes.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Las dos veces, la causa se encontró en un minuto y se arregló en una tarde. El negocio publicaba desde un perfil personal: una cuenta personal de Instagram, o un perfil personal de Facebook con el nombre del negocio, en lugar de una cuenta profesional hecha para negocios.',
+        },
+        { kind: 'heading', text: 'Qué lo causa de verdad' },
+        {
+          kind: 'paragraph',
+          text: 'Un perfil personal está hecho para que una persona comparta su vida con sus amigos. Muestra publicaciones y una biografía, y nada más. **Un perfil personal no tiene puerta de entrada: no hay botón de Llamar, ni de Correo, ni cómo llegar, ni números que te digan quién te está viendo.** El cliente que quiere reservar tiene que buscar tu teléfono por su cuenta, y la mayoría no se molesta.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Instagram reserva sus herramientas de negocio, como las estadísticas, los botones de contacto y la opción de promocionar una publicación, para las cuentas profesionales. Facebook va más allá: las reglas de Meta dicen que los perfiles son para personas, y que un negocio va en una Página. Un negocio que funciona desde un perfil personal de Facebook no solo pierde funciones; está incumpliendo las reglas, y eso puede hacer que le restrinjan la cuenta.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Es un error fácil de cometer. La mayoría de los negocios pequeños arrancan en la cuenta del dueño, los seguidores crecen y nadie vuelve atrás a cambiar la configuración.',
+        },
+        {
+          kind: 'image',
+          variant: 'clarity',
+          caption: 'El seguidor que no encuentra cómo entrar se queda en seguidor. El botón es lo que lo convierte en llamada.',
+          src: personalProfileDoorsWithoutHandles,
+          alt: 'Una fila de puertas idénticas en índigo claro, lisas y sin manija; solo la última tiene una pequeña manija naranja y está entreabierta.',
+        },
+        { kind: 'heading', text: '1. Revisa qué tipo de cuenta tienes' },
+        {
+          kind: 'paragraph',
+          text: 'En Instagram, abre tu perfil. Si arriba no aparece el Panel profesional y junto a Seguir no hay un botón de Contacto, es una cuenta personal. En Facebook, fíjate en cómo se conecta la gente contigo: si te mandan solicitudes de amistad, es un perfil personal; una Página tiene seguidores.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**Revísalo desde el teléfono de otra persona, porque lo que ves en tu propio perfil no es lo que ve un cliente.** Pídele a alguien del equipo o de la familia que abra tu perfil y te diga qué botones aparecen. Anota lo que falta.',
+        },
+        { kind: 'heading', text: '2. Cambia tu Instagram a cuenta profesional' },
+        {
+          kind: 'paragraph',
+          text: 'Abre tu perfil, toca el menú, entra en Configuración, luego en Tipo de cuenta y herramientas, y toca Cambiar a cuenta profesional. Elige Empresa y la categoría que un cliente reconocería, como Restaurante, Organizador de eventos o Concesionario de autos. Los nombres del menú cambian un poco según la versión de la app, pero el camino es el mismo.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**Al cambiar conservas tus seguidores y tus publicaciones; no empiezas de cero.** Dos cosas que debes saber antes de tocar. Una cuenta profesional es pública, así que si tu cuenta es privada, todos la van a poder ver. Y las estadísticas solo cuentan desde el día del cambio, así que mientras antes lo hagas, antes tienes números.',
+        },
+        { kind: 'heading', text: '3. Dale al negocio su propia Página de Facebook' },
+        {
+          kind: 'paragraph',
+          text: 'Deja tu perfil personal de Facebook para tu vida personal. Desde ahí, crea una Página para el negocio: abre el menú, elige Páginas, luego Crear, y añade el nombre, la categoría y una frase sobre qué vendes y dónde. Tú sigues como administrador; desde ahora el negocio publica desde la Página.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Después invita a seguir la Página a los amigos que en realidad son clientes, y comparte en tu perfil personal una publicación que lleve a ella. **Muda el negocio, no a la gente: tus amigos siguen la Página con un toque.**',
+        },
+        { kind: 'heading', text: '4. Llena las opciones de contacto y prueba cada una' },
+        {
+          kind: 'paragraph',
+          text: 'En Instagram, entra en Editar perfil y abre las opciones de contacto: teléfono, correo, y dirección si los clientes van a tu local. Si trabajas en casa del cliente, no pongas la dirección y escribe en la biografía la zona que cubres. En la Página de Facebook, pon el mismo teléfono, horario y sitio web, y elige como botón principal Llamar, Enviar mensaje o Reservar, el que corresponda a cómo recibes trabajos de verdad.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Luego pruébalo desde un teléfono que no sea el tuyo: toca Llamar, toca Correo, toca Cómo llegar. **Un botón que marca un número desconectado es peor que no tener botón.** Usa el mismo teléfono y horario que muestras en Google, para que el cliente reciba una sola respuesta en todas partes. Si tu ficha de Google todavía no lleva a ningún lado, nuestro artículo sobre [el enlace al sitio web que falta](/blog/gbp-missing-website-link-dallas) se arregla en diez minutos.',
+        },
+        { kind: 'heading', text: '5. Junta las dos cuentas en un solo lugar gratis, con un administrador de respaldo' },
+        {
+          kind: 'paragraph',
+          text: 'Meta Business Suite es gratis. Te muestra la cuenta de Instagram y la Página de Facebook lado a lado, junta los mensajes de las dos en una sola bandeja y te deja programar publicaciones. Conecta ahí las dos cuentas.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Ya que estás en la configuración, añade como administrador a una segunda persona de confianza. **Si a la cuenta del negocio solo se entra desde un teléfono, el negocio no es realmente su dueño.** Contamos qué pasa cuando ese teléfono se pierde en [nuestro artículo sobre depender de una sola plataforma](/blog/single-platform-dependency-dfw).',
+        },
+        { kind: 'heading', text: 'Cómo se mide' },
+        {
+          kind: 'paragraph',
+          text: 'Antes del cambio no hay nada que medir, y justo ese es el problema: una cuenta personal no te da ningún número. **Desde el primer día, el número que importa son los toques en tus botones de contacto, porque cada toque es un cliente intentando comunicarse contigo.**',
+        },
+        {
+          kind: 'paragraph',
+          text: 'En Instagram, abre el Panel profesional, luego Estadísticas, y mira la actividad del perfil: visitas al perfil y toques en los botones de Llamar, Correo y Cómo llegar, y en tu enlace. En Facebook, abre las estadísticas de la Página y mira las acciones que hizo la gente. Anota los dos números cada lunes en una nota sencilla.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Dale cuatro semanas. La primera te dice que los botones funcionan; cuatro semanas te dicen qué botón usan de verdad tus clientes, para que lo pongas primero. Cuenta también los mensajes: las consultas nuevas que llegan a la bandeja de Meta Business Suite son el cambio haciendo su trabajo.',
+        },
+        {
+          kind: 'image',
+          variant: 'insight',
+          caption: 'Una cuenta personal te deja adivinando. Una profesional te da un número que revisar cada lunes.',
+          src: personalProfileDialsLightUp,
+          alt: 'Un panel sereno de indicadores circulares vacíos en índigo apagado; uno en el centro se enciende con una aguja naranja delgada, mientras los demás siguen oscuros.',
+        },
+        { kind: 'heading', text: 'Qué no hacer' },
+        {
+          kind: 'paragraph',
+          text: 'No abras una cuenta de negocio nueva y abandones la vieja: perderías los seguidores y las publicaciones que ya construiste. Cambia la cuenta que tienes. **No cambies de personal a profesional y de vuelta una y otra vez: cada vez que regresas a personal, Instagram borra tus estadísticas.**',
+        },
+        {
+          kind: 'paragraph',
+          text: 'No compres seguidores para que la cuenta se vea activa: nunca tocan un botón. No mezcles fotos familiares en el feed del negocio. Y no borres tu perfil personal de Facebook: lo necesitas para administrar la Página.',
+        },
+        {
+          kind: 'quote',
+          text: 'Un cliente no puede llamar a un negocio que nunca le dio un botón para tocar.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Si tus seguidores ya están ahí, esto se arregla en una tarde: empieza hoy con el paso uno. Si quieres saber dónde más está perdiendo gente tu presencia en internet, el [Growth Score](/growth-score) es gratis: 12 preguntas, cuatro minutos. Si quieres que una persona revise tus redes, tu sitio web y tu perfil de Google y te diga qué arreglar primero, el [Diagnóstico](/diagnostic) cuesta $297, dura siete días y es una revisión humana con un entregable real.',
         },
       ],
     },
