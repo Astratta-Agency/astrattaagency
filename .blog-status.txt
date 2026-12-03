@@ -1,0 +1,7 @@
+IMAGES_FAIL
+https://github.com/Astratta-Agency/astrattaagency/actions/runs/47112850240
+--- últimas 40 líneas del paso de imágenes ---
+Modelo: gemini-3.1-flash-image
+Post: personal-profile-business-account-dallas
+  · personal-profile-business-account-dallas-cover.webp … 
+✗ Gemini 402: {"error":{"message":"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ","code":"payment_required"}}
