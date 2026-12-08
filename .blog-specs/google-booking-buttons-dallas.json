@@ -1,0 +1,15 @@
+{
+  "cover": {
+    "concept": "A row of identical muted-indigo doorways standing on a calm pale field; all but one fade softly into the background as if gently closing, while a single doorway stands open with warm orange light spilling out onto one short path leading toward the viewer."
+  },
+  "inline": [
+    {
+      "name": "one-door",
+      "concept": "Several thin muted-indigo lines start from a single point on the left and branch toward many small exits on the right; every branch fades out except one, which continues bold in warm orange to a single open frame."
+    },
+    {
+      "name": "walked-path",
+      "concept": "A single winding path drawn across a calm pale field, with small evenly spaced dots placed all the way along it from start to finish, ending at a softly glowing warm orange circle; one earlier gap in the path has been carefully closed with a fresh segment."
+    }
+  ]
+}

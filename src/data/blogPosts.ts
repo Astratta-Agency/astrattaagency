@@ -117,6 +117,9 @@ import bilingualSiteQueryCount from '@/assets/blog/bilingual-customers-one-langu
 import productPhotosCover from '@/assets/blog/product-photos-no-reach-dallas-cover.webp'
 import productPhotosStillCatalog from '@/assets/blog/product-photos-no-reach-dallas-still-catalog.webp'
 import productPhotosShareRipple from '@/assets/blog/product-photos-no-reach-dallas-share-ripple.webp'
+import googleBookingButtonsCover from '@/assets/blog/google-booking-buttons-dallas-cover.webp'
+import googleBookingButtonsOneDoor from '@/assets/blog/google-booking-buttons-dallas-one-door.webp'
+import googleBookingButtonsWalkedPath from '@/assets/blog/google-booking-buttons-dallas-walked-path.webp'
 export type AuthorId = keyof typeof AUTHORS
 
 export type ResolvedAuthor = { name: string; role: string }
@@ -5739,6 +5742,220 @@ export const BLOG_POSTS: BlogPostSource[] = [
         {
           kind: 'paragraph',
           text: 'Si tienes un [restaurante](/industries/restaurants) o cualquier negocio donde el trabajo pasa frente a ti, empieza esta semana con el paso uno. Si quieres saber dónde más está perdiendo gente tu presencia en internet, el [Growth Score](/growth-score) es gratis: 12 preguntas, cuatro minutos. Si quieres que una persona revise tus redes, tu sitio web y tu perfil de Google y te diga qué arreglar primero, el [Diagnóstico](/diagnostic) cuesta $297, dura siete días y es una revisión humana con un entregable real.',
+        },
+      ],
+    },
+  },
+  {
+    slug: { en: 'google-booking-buttons-dallas', es: 'botones-de-reserva-google-dallas' },
+    title: {
+      en: 'Google now lets Dallas businesses switch off booking buttons they never chose',
+      es: 'Google ya deja a los negocios de Dallas apagar los botones de reserva que no eligieron',
+    },
+    excerpt: {
+      en: 'Businesses that take reservations or appointments can now switch off third-party booking providers on their Google profile themselves. Here is the four-step check a Dallas–Fort Worth owner can do this week, and what to ignore.',
+      es: 'Los negocios que trabajan con reservas o citas ya pueden apagar, ellos mismos, los proveedores externos de reservas de su perfil de Google. La revisión de cuatro pasos que un dueño en Dallas–Fort Worth puede hacer esta semana, y lo que conviene ignorar.',
+    },
+    category: 'digital-marketing',
+    publishedAt: '2026-12-08',
+    readingTime: { en: '5 min read', es: '5 min de lectura' },
+    coverGradient: 'from-primary/20 to-secondary/20',
+    coverVariant: 'gbp',
+    coverImage: googleBookingButtonsCover,
+    coverAlt: {
+      en: 'A row of identical muted indigo doorways on a calm pale field; all but one fade softly into the background, while one stands open with warm orange light spilling onto a short path.',
+      es: 'Una fila de puertas índigo idénticas sobre un fondo claro y sereno; todas se desvanecen suavemente menos una, que está abierta y deja salir una luz naranja cálida sobre un camino corto.',
+    },
+    author: 'hisbelis',
+    metaTitle: {
+      en: 'Google Booking Buttons: A Dallas Owner’s Check | Astratta',
+      es: 'Botones de reserva en Google: guía Dallas | Astratta',
+    },
+    metaDescription: {
+      en: 'Dallas businesses can now switch off third-party booking buttons on their Google profile. A four-step check to keep one clear way to book and measure it.',
+      es: 'En Dallas ya puedes apagar los botones de reserva de terceros en tu perfil de Google. Revisión en cuatro pasos para dejar una sola forma de reservar y medirla.',
+    },
+    body: {
+      en: [
+        {
+          kind: 'paragraph',
+          text: 'Google’s December newsletter for Business Profile owners, published on December 7, carried a small change that matters more than it sounds. Businesses in Dallas and across DFW that take reservations or appointments can now switch off individual third-party booking providers on their own Google profile. One provider at a time, from the profile itself, and any of them can be turned back on later.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Until now, a booking button that reached your profile through a partner usually stayed there until you asked that partner to remove it, and Google’s help pages give providers several days to act on that request. The same newsletter added Facebook Messenger as a chat option and small restaurant logos on ordering links. Those are minor. The booking switch is the one worth ten minutes this week.',
+        },
+        { kind: 'heading', text: 'Why it matters for a DFW business' },
+        {
+          kind: 'paragraph',
+          text: 'When someone in Plano or Fort Worth finds you on Google Maps, the Book or Reserve button is often the last thing they touch before they become a customer. **Whoever controls that button controls the last step of the sale, and on many profiles it isn’t the business.**',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Booking buttons arrive through partners: a reservation app you tested two years ago, a scheduling tool a former manager connected, a marketplace that lists you next to your competitors. Each one can show up as an option. A customer who taps the wrong one can land on a page with old availability, a different price list, or other businesses’ offers beside yours.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'It hits hardest in the categories where DFW customers book before they show up: med spas, salons, restaurants that take reservations, fitness studios. A booking lost on a third-party page doesn’t look like a lost sale in your reports. It looks like nothing happened.',
+        },
+        { kind: 'heading', text: 'What to do this week' },
+        {
+          kind: 'paragraph',
+          text: 'Four steps, in this order. The first takes five minutes, and the whole list fits in one afternoon. You don’t need an agency or new software for any of it.',
+        },
+        { kind: 'heading', text: '1. Look at your profile the way a customer does' },
+        {
+          kind: 'paragraph',
+          text: 'On your phone, open Google Maps, search your business name and tap the booking or reservation button. Write down every provider it offers and where each one takes you. Then do the same from a laptop with a regular Google search, because the options can look different from one screen to another.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**You can’t fix a path you’ve never walked, and most owners have never booked themselves through their own Google profile.** If a provider shows times you don’t offer, services you stopped selling or prices that changed months ago, it goes on the list.',
+        },
+        { kind: 'heading', text: '2. Keep one door and switch off the rest' },
+        {
+          kind: 'paragraph',
+          text: 'Decide which booking system actually runs your calendar. That one stays. For the others, sign in to your Business Profile, open Bookings, find the provider, turn its switch off and confirm. Waitlists are handled separately: switching a provider off under bookings does not switch it off under waitlists, so check both.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Before you switch anything off, log in to that provider and look for appointments already scheduled through it. Move or confirm them first, so a customer who booked last week doesn’t fall through the gap. **One clear way to book beats three confusing ones: every extra option is one more place a customer can hesitate or land somewhere wrong.**',
+        },
+        {
+          kind: 'image',
+          variant: 'gbp',
+          caption: 'Every extra booking option is a door you don’t control. Keep the one that leads to your calendar.',
+          src: googleBookingButtonsOneDoor,
+          alt: 'Several thin indigo lines start from a single point and branch toward many small exits; all of the branches fade out except one, which continues bold and warm orange to a single open frame.',
+        },
+        { kind: 'heading', text: '3. Book a real appointment through the button you kept' },
+        {
+          kind: 'paragraph',
+          text: 'Use your own phone and a personal email, and book a real slot. Check that the confirmation arrives, that the time lands in your calendar and that the reminder shows the right address. Then cancel it the way a customer would. **If the booking you kept fails even once in your own test, it is failing for customers you never hear from.**',
+        },
+        {
+          kind: 'paragraph',
+          text: 'If you don’t use booking software and you take appointments by phone or message, the simplest option may be to switch every provider off and let the call and website buttons do the work. Our post on [after-hours bookings](/blog/after-hours-booking-dfw) covers what happens to the customer who finds you at nine on a weeknight.',
+        },
+        { kind: 'heading', text: '4. Write down the numbers before and after' },
+        {
+          kind: 'paragraph',
+          text: 'In your Business Profile, open Performance and note this month’s calls, website clicks and bookings, if your profile shows them. Check the same numbers once a week for four weeks after the change. **You’re not looking for a spike; you’re looking for bookings that stop leaking to another platform and start showing up where you can see them.**',
+        },
+        {
+          kind: 'image',
+          variant: 'checklist',
+          caption: 'Walk the path once yourself. Then let four weeks of numbers tell you if it holds.',
+          src: googleBookingButtonsWalkedPath,
+          alt: 'A single winding path across a pale field, with small dots placed all the way along it from start to finish, ending at a softly glowing warm orange circle; one earlier gap in the path has been closed.',
+        },
+        { kind: 'heading', text: 'What to ignore' },
+        {
+          kind: 'paragraph',
+          text: 'Ignore the Messenger chat option unless someone on your team will answer within minutes; a chat button nobody watches is worse than no chat button at all. Ignore the restaurant logo on ordering links. It’s cosmetic, and it changes nothing about who gets the order.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'And ignore anyone who says this is the moment to buy new booking software. **The change gives you control over what already exists; it doesn’t ask you to add anything.** Clean up first. Decide on new tools later, with a month of numbers in hand.',
+        },
+        {
+          kind: 'quote',
+          text: 'If a stranger controls the Book button on your profile, a stranger controls the last step of your sale.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'If you run a [med spa](/industries/med-spa) or a [restaurant](/industries/restaurants), do step one today. If you want to see where else your online presence is losing people, the [Growth Score](/growth-score) is free: 12 questions, four minutes. If you want a person to go through your Google profile, your website and your booking path and tell you what to fix first, the [Diagnostic](/diagnostic) is a $297, seven-day human review with a real deliverable.',
+        },
+      ],
+      es: [
+        {
+          kind: 'paragraph',
+          text: 'El boletín de diciembre que Google envía a los dueños de Perfiles de Negocio, publicado el 7 de diciembre, trae un cambio pequeño que pesa más de lo que parece. Los negocios de Dallas y de todo DFW que trabajan con reservas o citas ya pueden apagar, ellos mismos, cada proveedor externo de reservas que aparece en su perfil de Google. Uno por uno, desde el propio perfil, y con la opción de volver a encenderlo cuando quieran.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Hasta ahora, si un botón de reserva llegaba a tu perfil a través de un socio, lo normal era que se quedara ahí hasta que le pidieras a ese socio que lo quitara, y la ayuda de Google le da al proveedor varios días para atender la solicitud. El mismo boletín suma Facebook Messenger como opción de chat y pequeños logos de restaurante en los enlaces de pedidos. Son detalles. El interruptor de reservas es lo que merece diez minutos esta semana.',
+        },
+        { kind: 'heading', text: 'Por qué le importa a un negocio en DFW' },
+        {
+          kind: 'paragraph',
+          text: 'Cuando alguien en Plano o en Fort Worth te encuentra en Google Maps, el botón de Reservar suele ser lo último que toca antes de convertirse en cliente. **Quien controla ese botón controla el último paso de la venta, y en muchos perfiles no es el negocio.**',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Los botones de reserva llegan por medio de socios: una app de reservas que probaste hace dos años, una herramienta de agenda que conectó un gerente que ya no está, un marketplace que te muestra al lado de la competencia. Cada uno puede aparecer como opción. El cliente que toca el equivocado puede terminar en una página con horarios viejos, otra lista de precios o las ofertas de otros negocios junto a la tuya.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Duele más en los rubros donde en DFW se reserva antes de llegar: med spas, salones, restaurantes con reservación, estudios de entrenamiento. Una reserva que se pierde en la página de un tercero no aparece en tus reportes como una venta perdida. Aparece como si no hubiera pasado nada.',
+        },
+        { kind: 'heading', text: 'Qué hacer esta semana' },
+        {
+          kind: 'paragraph',
+          text: 'Cuatro pasos, en este orden. El primero toma cinco minutos y la lista completa cabe en una tarde. Para ninguno necesitas agencia ni software nuevo.',
+        },
+        { kind: 'heading', text: '1. Mira tu perfil como lo ve un cliente' },
+        {
+          kind: 'paragraph',
+          text: 'Desde el celular, abre Google Maps, busca el nombre de tu negocio y toca el botón de reservar. Anota cada proveedor que aparece y a dónde te lleva cada uno. Luego repite desde una computadora con una búsqueda normal en Google, porque las opciones pueden cambiar de una pantalla a otra.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**No puedes arreglar un camino que nunca has recorrido, y la mayoría de los dueños jamás ha reservado en su propio negocio desde Google.** Si un proveedor muestra horarios que no ofreces, servicios que ya no vendes o precios que cambiaron hace meses, va a la lista.',
+        },
+        { kind: 'heading', text: '2. Deja una sola puerta y apaga las demás' },
+        {
+          kind: 'paragraph',
+          text: 'Define en qué sistema llevas de verdad tu agenda. Ese se queda. Para los demás, entra a tu Perfil de Negocio, abre Reservas, busca al proveedor, apaga su interruptor y confirma. Las listas de espera van aparte: apagar un proveedor en reservas no lo apaga en lista de espera, así que revisa las dos.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Antes de apagar nada, entra a ese proveedor y busca las citas que ya se agendaron por ahí. Muévelas o confírmalas primero, para que nadie que reservó la semana pasada se quede en el aire. **Una sola forma clara de reservar vale más que tres confusas: cada opción de más es otro lugar donde el cliente duda o termina donde no debía.**',
+        },
+        {
+          kind: 'image',
+          variant: 'gbp',
+          caption: 'Cada opción de reserva de más es una puerta que no controlas. Quédate con la que lleva a tu agenda.',
+          src: googleBookingButtonsOneDoor,
+          alt: 'Varias líneas índigo delgadas salen de un mismo punto y se ramifican hacia muchas salidas pequeñas; todas se desvanecen menos una, que sigue firme y en naranja cálido hasta un único marco abierto.',
+        },
+        { kind: 'heading', text: '3. Haz una reserva real con el botón que dejaste' },
+        {
+          kind: 'paragraph',
+          text: 'Usa tu propio teléfono y un correo personal, y reserva un horario de verdad. Comprueba que llegue la confirmación, que la cita aparezca en tu agenda y que el recordatorio tenga la dirección correcta. Después cancela como lo haría un cliente. **Si la reserva falla una sola vez en tu propia prueba, está fallando con clientes de los que nunca te vas a enterar.**',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Si no usas software de reservas y das citas por teléfono o por mensaje, quizá lo más sencillo sea apagar a todos los proveedores y dejar que los botones de llamada y de sitio web hagan el trabajo. En nuestro artículo sobre [reservas fuera de horario](/blog/after-hours-booking-dfw) contamos qué pasa con el cliente que te encuentra a las nueve de la noche entre semana.',
+        },
+        { kind: 'heading', text: '4. Anota los números antes y después' },
+        {
+          kind: 'paragraph',
+          text: 'En tu Perfil de Negocio, abre Rendimiento y anota las llamadas, los clics al sitio web y las reservas de este mes, si tu perfil las muestra. Revisa los mismos números una vez por semana durante cuatro semanas. **No buscas un pico: buscas reservas que dejan de irse a otra plataforma y empiezan a aparecer donde tú las ves.**',
+        },
+        {
+          kind: 'image',
+          variant: 'checklist',
+          caption: 'Recorre el camino una vez tú mismo. Después, que cuatro semanas de números te digan si aguanta.',
+          src: googleBookingButtonsWalkedPath,
+          alt: 'Un solo camino sinuoso sobre un fondo claro, con pequeños puntos colocados a lo largo de todo el recorrido, que termina en un círculo naranja cálido que brilla suavemente; un hueco anterior del camino ya está cerrado.',
+        },
+        { kind: 'heading', text: 'Qué ignorar' },
+        {
+          kind: 'paragraph',
+          text: 'Ignora la opción de chat por Messenger, salvo que alguien de tu equipo vaya a contestar en minutos: un botón de chat que nadie atiende es peor que no tenerlo. Ignora también el logo en los enlaces de pedidos. Es cosmético y no cambia quién se queda con el pedido.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'E ignora a quien te diga que este es el momento de comprar un software de reservas nuevo. **El cambio te da control sobre lo que ya existe; no te pide agregar nada.** Primero ordena. Las herramientas nuevas se deciden después, con un mes de números en la mano.',
+        },
+        {
+          kind: 'quote',
+          text: 'Si un extraño controla el botón de Reservar de tu perfil, un extraño controla el último paso de tu venta.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Si tienes un [med spa](/industries/med-spa) o un [restaurante](/industries/restaurants), haz hoy el paso uno. Si quieres ver dónde más está perdiendo gente tu presencia en internet, el [Growth Score](/growth-score) es gratis: 12 preguntas, cuatro minutos. Si quieres que una persona revise tu perfil de Google, tu sitio web y tu camino de reserva y te diga qué arreglar primero, el [Diagnóstico](/diagnostic) cuesta $297, dura siete días y es una revisión humana con un entregable real.',
         },
       ],
     },
