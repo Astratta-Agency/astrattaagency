@@ -1,0 +1,15 @@
+{
+  "cover": {
+    "concept": "A single pale door in a wide calm field, marked only by a small muted-indigo nameplate, while a soft accent-orange path curves past it at a short distance without turning in, suggesting a business that can only be found by those who already know its name."
+  },
+  "inline": [
+    {
+      "name": "brand-only-label",
+      "concept": "One bold muted-indigo label hanging alone on a pale wall, with several small accent-orange shapes drifting past underneath it from left to right without slowing or stopping, conveying that a name alone does not catch passers-by who are looking for something else."
+    },
+    {
+      "name": "service-city-first-line",
+      "concept": "A neat stack of pale horizontal bands like lines of a page; a thin accent-orange line runs along the very top edge of the stack, and a small muted-indigo mark rests quietly at the far end of that line, conveying that what you do and where comes first and the name comes last."
+    }
+  ]
+}

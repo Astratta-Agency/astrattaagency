@@ -117,6 +117,9 @@ import bilingualSiteQueryCount from '@/assets/blog/bilingual-customers-one-langu
 import productPhotosCover from '@/assets/blog/product-photos-no-reach-dallas-cover.webp'
 import productPhotosStillCatalog from '@/assets/blog/product-photos-no-reach-dallas-still-catalog.webp'
 import productPhotosShareRipple from '@/assets/blog/product-photos-no-reach-dallas-share-ripple.webp'
+import foundByNameCover from '@/assets/blog/found-by-name-not-service-dallas-cover.webp'
+import foundByNameBrandOnlyLabel from '@/assets/blog/found-by-name-not-service-dallas-brand-only-label.webp'
+import foundByNameServiceCityFirstLine from '@/assets/blog/found-by-name-not-service-dallas-service-city-first-line.webp'
 export type AuthorId = keyof typeof AUTHORS
 
 export type ResolvedAuthor = { name: string; role: string }
@@ -5739,6 +5742,246 @@ export const BLOG_POSTS: BlogPostSource[] = [
         {
           kind: 'paragraph',
           text: 'Si tienes un [restaurante](/industries/restaurants) o cualquier negocio donde el trabajo pasa frente a ti, empieza esta semana con el paso uno. Si quieres saber dónde más está perdiendo gente tu presencia en internet, el [Growth Score](/growth-score) es gratis: 12 preguntas, cuatro minutos. Si quieres que una persona revise tus redes, tu sitio web y tu perfil de Google y te diga qué arreglar primero, el [Diagnóstico](/diagnostic) cuesta $297, dura siete días y es una revisión humana con un entregable real.',
+        },
+      ],
+    },
+  },
+  {
+    slug: { en: 'found-by-name-not-service-dallas', es: 'aparezco-por-nombre-no-por-servicio-dallas' },
+    title: {
+      en: 'Dallas customers find you by name, but not when they search for what you do',
+      es: 'En Dallas te encuentran por tu nombre, pero no cuando buscan lo que haces',
+    },
+    excerpt: {
+      en: 'Type your business name into Google and you’re first. Type your service and your city and you’re nowhere. Five fixes a Dallas–Fort Worth owner can make this week without hiring anyone, and the Search Console number that proves they worked.',
+      es: 'Escribes el nombre de tu negocio en Google y sales primero. Escribes tu servicio y tu ciudad y no apareces. Cinco arreglos que un dueño de Dallas–Fort Worth puede hacer esta semana sin contratar a nadie, y el número de Search Console que prueba que funcionaron.',
+    },
+    category: 'web-conversion',
+    publishedAt: '2026-12-10',
+    readingTime: { en: '5 min read', es: '5 min de lectura' },
+    coverGradient: 'from-primary/20 to-secondary/20',
+    coverVariant: 'clarity',
+    coverImage: foundByNameCover,
+    coverAlt: {
+      en: 'A single pale door marked only by a small indigo nameplate stands in a wide, calm field, while a soft orange path passes beside it without turning in.',
+      es: 'Una sola puerta clara, marcada apenas con una pequeña placa índigo, en un campo amplio y sereno, mientras un camino naranja suave pasa a su lado sin entrar.',
+    },
+    author: 'hisbelis',
+    metaTitle: {
+      en: 'Found by Name, Not by Service in Dallas? | Astratta',
+      es: 'Solo te encuentran por tu nombre en Dallas | Astratta',
+    },
+    metaDescription: {
+      en: 'Dallas owners: Google shows you for your name but not for your service and city. Five fixes to your page title, headline and profile, and how to measure them.',
+      es: 'Dueños en Dallas: Google te muestra por tu nombre, no por tu servicio y ciudad. Cinco arreglos al título, al encabezado y al perfil, y cómo medir si funcionan.',
+    },
+    body: {
+      en: [
+        {
+          kind: 'paragraph',
+          text: 'Here is how owners put it: “If you search my company’s name, I’m the first result. If you search what I do in my city, I don’t show up at all.” We hear it from restaurants, contractors and service businesses in Dallas and across DFW, and it came up again and again in our recent audits.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Showing up for your own name feels like proof that your SEO works. It isn’t. The people searching your name already know you. The ones you’re missing are typing “roof repair Plano” or “birthday party venue Carrollton”, and they have never heard of you.',
+        },
+        { kind: 'heading', text: 'What actually causes it' },
+        {
+          kind: 'paragraph',
+          text: 'Google can only match you to a search if your pages say, in plain words, what you do and where. In the audits, the website’s first screen said the business name and a slogan: “Welcome to…”, “Quality you can trust”. The page title in the browser tab was the business name, or worse, “Home”. **If the words “service” and “city” never appear together on your site, Google has no reason to connect you to that search.**',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Google says it ranks local results mainly on three things: relevance, distance and prominence. Distance you can’t change, and prominence (reviews, links, mentions) takes months. Relevance is the one you control today, and it comes from the words on your website and your Google Business Profile.',
+        },
+        {
+          kind: 'image',
+          variant: 'clarity',
+          caption: 'A name only answers people who already know you. Everyone else is searching for the job.',
+          src: foundByNameBrandOnlyLabel,
+          alt: 'A bold indigo label hangs alone on a pale wall, while several small orange shapes drift past below it without stopping.',
+        },
+        { kind: 'heading', text: '1. Confirm the problem in Search Console' },
+        {
+          kind: 'paragraph',
+          text: 'Open Google Search Console (it’s free; if you don’t have it, setting it up is the first job). Go to Performance, then Search results. Add a Query filter, choose “Queries not containing” and type your business name. What’s left is every search that found you without knowing your name.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'If that list is nearly empty, or full of searches you don’t care about, you’ve confirmed it. **That filtered list is the honest version of your SEO report: everything else is people who were already looking for you.** Write down its total clicks and impressions for the last three months. That’s your baseline.',
+        },
+        { kind: 'heading', text: '2. Pick one phrase per page, in your customers’ words' },
+        {
+          kind: 'paragraph',
+          text: 'Choose your main service and the city where most of your customers are. Use the words a customer would type, not your internal ones: “kitchen remodel Dallas”, not “residential interior solutions”. To check the wording, open your Google Business Profile performance view and look at the searches people used to find you.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**One page, one service, one city: a page that tries to rank for everything usually ranks for nothing.** Your homepage gets your main phrase. If you offer more services, each one deserves its own page, which is the same fix we laid out in [when your website shows only one service](/blog/website-shows-one-service-dallas).',
+        },
+        { kind: 'heading', text: '3. Rewrite your page title' },
+        {
+          kind: 'paragraph',
+          text: 'The page title is the line in the browser tab and, often, the blue headline in Google’s results. In Wix, Squarespace and WordPress it lives in the page’s SEO settings, usually labeled “SEO title” or “title tag”. Put the service and city first and your name last: “Kitchen Remodeling in Dallas | Your Company”, kept around 60 characters.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**Your name goes at the end of the title, because the people who need to see it first don’t know it yet.** Do the same on every service page, each with its own phrase. Never leave a page titled “Home” or “Services”.',
+        },
+        { kind: 'heading', text: '4. Put the phrase in the first headline people see' },
+        {
+          kind: 'paragraph',
+          text: 'The biggest line on your homepage, the H1, should say what you do and where, in a sentence a person would actually say: “Kitchen and bathroom remodeling in Dallas and Plano.” Your slogan can live underneath it. Then use the same phrase once, naturally, in the first paragraph below.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**The headline has two readers, the customer and Google, and both need to know in three seconds what you do and where.** Don’t repeat the phrase ten times; write it once where it belongs and let the rest of the page explain the work.',
+        },
+        { kind: 'heading', text: '5. Make your Google profile say the same thing' },
+        {
+          kind: 'paragraph',
+          text: 'Open your Google Business Profile. Check that the primary category matches your main service exactly, not a broad cousin of it. Add each service you offer in the services section. Rewrite the description so it says, in plain words, what you do and which cities you serve, the same words as your homepage.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Google asks for complete and detailed business information so it can match you to relevant searches. **When your website and your profile describe you in the same words, Google stops guessing.** If you haven’t walked through the rest of the profile in a while, our [local SEO checklist](/blog/local-seo-checklist-dfw) covers it in one sitting.',
+        },
+        { kind: 'heading', text: 'How to measure it' },
+        {
+          kind: 'paragraph',
+          text: '**The number that matters is clicks from searches that don’t contain your name.** Go back to the same Search Console filter from step one every two weeks. Compare clicks and impressions against your baseline, and look at the average position of the exact phrase you chose.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Impressions usually move first: Google starts testing you for the phrase before anyone clicks. Give it six to eight weeks before you judge it. On the Google profile side, watch the performance view for searches and website clicks.',
+        },
+        {
+          kind: 'image',
+          variant: 'insight',
+          caption: 'Measure the searches that found you without your name. That’s the growth.',
+          src: foundByNameServiceCityFirstLine,
+          alt: 'A thin orange line runs along the very top of a stack of pale horizontal bands, while a small indigo mark sits quietly at the end of the line.',
+        },
+        { kind: 'heading', text: 'What not to do' },
+        {
+          kind: 'paragraph',
+          text: 'Don’t stuff the phrase into every sentence or hide a list of city names at the bottom of the page; Google treats that as spam. Don’t create twenty city pages that say the same thing with the name swapped. **Don’t add your city to your business name on Google unless it’s really part of your legal name;** that breaks Google’s guidelines and can get the profile suspended.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'And don’t change your page title every week. Pick the phrase, make the five changes, and leave them alone long enough to measure.',
+        },
+        {
+          kind: 'quote',
+          text: 'Showing up for your own name only proves that people who already know you can find you. Growth is everyone else.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'If you run a [home improvement business](/industries/home-improvement) or any service where customers search for the job before they know a name, start with step one this week. To see where else your online presence is losing people, the [Growth Score](/growth-score) is free: 12 questions, four minutes. If you want a person to go through your website, your Google profile and your search data and tell you what to fix first, the [Diagnostic](/diagnostic) is a $297, seven-day human review with a real deliverable.',
+        },
+      ],
+      es: [
+        {
+          kind: 'paragraph',
+          text: 'Así lo cuentan los dueños: “Si buscas el nombre de mi empresa, salgo primero. Si buscas lo que hago en mi ciudad, no aparezco.” Lo oímos de restaurantes, contratistas y negocios de servicios en Dallas y todo DFW, y volvió a salir una y otra vez en nuestras auditorías recientes.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Aparecer por tu propio nombre se siente como prueba de que tu SEO funciona. No lo es. Quien busca tu nombre ya te conoce. Los que te faltan están escribiendo “reparación de techos Plano” o “salón de fiestas Carrollton”, y nunca han oído hablar de ti.',
+        },
+        { kind: 'heading', text: 'Qué lo causa de verdad' },
+        {
+          kind: 'paragraph',
+          text: 'Google solo puede mostrarte en una búsqueda si tus páginas dicen, con palabras simples, qué haces y dónde. En las auditorías, la primera pantalla del sitio decía el nombre del negocio y un eslogan: “Bienvenidos a…”, “Calidad en la que puedes confiar”. El título de la página en la pestaña del navegador era el nombre del negocio o, peor, “Inicio”. **Si las palabras “servicio” y “ciudad” nunca aparecen juntas en tu sitio, Google no tiene razón para conectarte con esa búsqueda.**',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Google dice que ordena los resultados locales sobre todo por tres cosas: relevancia, distancia y prominencia. La distancia no la puedes cambiar, y la prominencia (reseñas, enlaces, menciones) toma meses. La relevancia es la que controlas hoy, y sale de las palabras de tu sitio web y de tu Perfil de Negocio de Google.',
+        },
+        {
+          kind: 'image',
+          variant: 'clarity',
+          caption: 'Un nombre solo le responde a quien ya te conoce. Todos los demás están buscando el trabajo.',
+          src: foundByNameBrandOnlyLabel,
+          alt: 'Una etiqueta índigo marcada cuelga sola en una pared clara, mientras varias formas naranjas pequeñas pasan por debajo sin detenerse.',
+        },
+        { kind: 'heading', text: '1. Confirma el problema en Search Console' },
+        {
+          kind: 'paragraph',
+          text: 'Abre Google Search Console (es gratis; si no lo tienes, instalarlo es lo primero). Entra a Rendimiento y luego a Resultados de búsqueda. Añade un filtro de Consulta, elige “Consultas que no contienen” y escribe el nombre de tu negocio. Lo que queda son todas las búsquedas que te encontraron sin saber cómo te llamas.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Si esa lista está casi vacía, o llena de búsquedas que no te interesan, ya lo confirmaste. **Esa lista filtrada es la versión honesta de tu reporte de SEO: todo lo demás es gente que ya te estaba buscando.** Anota sus clics e impresiones de los últimos tres meses. Ese es tu punto de partida.',
+        },
+        { kind: 'heading', text: '2. Elige una frase por página, con las palabras de tus clientes' },
+        {
+          kind: 'paragraph',
+          text: 'Escoge tu servicio principal y la ciudad donde está la mayoría de tus clientes. Usa las palabras que escribiría un cliente, no las tuyas de adentro: “remodelación de cocinas Dallas”, no “soluciones integrales de interiores”. Para comprobar cómo lo dicen, abre la vista de rendimiento de tu Perfil de Negocio de Google y mira las búsquedas con las que te encontraron.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**Una página, un servicio, una ciudad: la página que intenta posicionar para todo casi nunca posiciona para nada.** Tu página de inicio se queda con la frase principal. Si ofreces más servicios, cada uno merece su propia página, el mismo arreglo que explicamos en [cuando tu sitio web muestra un solo servicio](/blog/website-shows-one-service-dallas).',
+        },
+        { kind: 'heading', text: '3. Reescribe el título de tu página' },
+        {
+          kind: 'paragraph',
+          text: 'El título de la página es la línea de la pestaña del navegador y, muchas veces, el titular azul en los resultados de Google. En Wix, Squarespace y WordPress está en la configuración SEO de la página, casi siempre como “Título SEO” o “title tag”. Pon primero el servicio y la ciudad, y tu nombre al final: “Remodelación de cocinas en Dallas | Tu Empresa”, en unos 60 caracteres.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**Tu nombre va al final del título, porque quienes necesitan verlo primero todavía no lo conocen.** Haz lo mismo en cada página de servicio, cada una con su frase. Nunca dejes una página titulada “Inicio” o “Servicios”.',
+        },
+        { kind: 'heading', text: '4. Pon la frase en el primer titular que la gente ve' },
+        {
+          kind: 'paragraph',
+          text: 'La línea más grande de tu página de inicio, el H1, tiene que decir qué haces y dónde, con una frase que una persona diría de verdad: “Remodelación de cocinas y baños en Dallas y Plano.” Tu eslogan puede ir debajo. Luego usa la misma frase una vez, con naturalidad, en el primer párrafo.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**El titular tiene dos lectores, el cliente y Google, y los dos necesitan saber en tres segundos qué haces y dónde.** No repitas la frase diez veces; escríbela una vez donde va y deja que el resto de la página explique el trabajo.',
+        },
+        { kind: 'heading', text: '5. Haz que tu perfil de Google diga lo mismo' },
+        {
+          kind: 'paragraph',
+          text: 'Abre tu Perfil de Negocio de Google. Revisa que la categoría principal coincida exactamente con tu servicio principal, no con un primo lejano. Añade cada servicio que ofreces en la sección de servicios. Reescribe la descripción para que diga, con palabras simples, qué haces y en qué ciudades, con las mismas palabras de tu página de inicio.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Google pide información completa y detallada del negocio para poder mostrarte en búsquedas relevantes. **Cuando tu sitio y tu perfil te describen con las mismas palabras, Google deja de adivinar.** Si hace tiempo que no revisas el resto del perfil, nuestro [checklist de SEO local](/blog/local-seo-checklist-dfw) lo cubre en una sola sentada.',
+        },
+        { kind: 'heading', text: 'Cómo se mide' },
+        {
+          kind: 'paragraph',
+          text: '**El número que importa son los clics de búsquedas que no contienen tu nombre.** Vuelve cada dos semanas al mismo filtro de Search Console del paso uno. Compara clics e impresiones con tu punto de partida, y mira la posición media de la frase exacta que elegiste.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Las impresiones suelen moverse primero: Google empieza a probarte con la frase antes de que alguien haga clic. Dale de seis a ocho semanas antes de juzgar. En el perfil de Google, mira en la vista de rendimiento las búsquedas y los clics al sitio web.',
+        },
+        {
+          kind: 'image',
+          variant: 'insight',
+          caption: 'Mide las búsquedas que te encontraron sin tu nombre. Ese es el crecimiento.',
+          src: foundByNameServiceCityFirstLine,
+          alt: 'Una línea naranja delgada recorre el borde superior de una pila de franjas horizontales claras, mientras una pequeña marca índigo descansa al final de la línea.',
+        },
+        { kind: 'heading', text: 'Qué no hacer' },
+        {
+          kind: 'paragraph',
+          text: 'No metas la frase en cada oración ni escondas una lista de ciudades al pie de la página; Google lo trata como spam. No crees veinte páginas de ciudades que dicen lo mismo con el nombre cambiado. **No le añadas tu ciudad al nombre de tu negocio en Google salvo que de verdad sea parte de tu nombre legal;** eso rompe las normas de Google y puede suspender el perfil.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Y no cambies el título de la página cada semana. Elige la frase, haz los cinco cambios y déjalos quietos el tiempo suficiente para medir.',
+        },
+        {
+          kind: 'quote',
+          text: 'Aparecer por tu propio nombre solo prueba que te encuentra quien ya te conoce. El crecimiento son todos los demás.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Si tienes un [negocio de remodelación](/industries/home-improvement) o cualquier servicio donde el cliente busca el trabajo antes de conocer un nombre, empieza esta semana con el paso uno. Para ver dónde más está perdiendo gente tu presencia en internet, el [Growth Score](/growth-score) es gratis: 12 preguntas, cuatro minutos. Si quieres que una persona revise tu sitio web, tu perfil de Google y tus datos de búsqueda y te diga qué arreglar primero, el [Diagnóstico](/diagnostic) cuesta $297, dura siete días y es una revisión humana con un entregable real.',
         },
       ],
     },
