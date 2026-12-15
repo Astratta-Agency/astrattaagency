@@ -117,6 +117,9 @@ import bilingualSiteQueryCount from '@/assets/blog/bilingual-customers-one-langu
 import productPhotosCover from '@/assets/blog/product-photos-no-reach-dallas-cover.webp'
 import productPhotosStillCatalog from '@/assets/blog/product-photos-no-reach-dallas-still-catalog.webp'
 import productPhotosShareRipple from '@/assets/blog/product-photos-no-reach-dallas-share-ripple.webp'
+import coreUpdateCover from '@/assets/blog/google-core-update-december-dallas-cover.webp'
+import coreUpdateCompleteAnswer from '@/assets/blog/google-core-update-december-dallas-complete-answer.webp'
+import coreUpdateFixedMarker from '@/assets/blog/google-core-update-december-dallas-fixed-marker.webp'
 export type AuthorId = keyof typeof AUTHORS
 
 export type ResolvedAuthor = { name: string; role: string }
@@ -5739,6 +5742,236 @@ export const BLOG_POSTS: BlogPostSource[] = [
         {
           kind: 'paragraph',
           text: 'Si tienes un [restaurante](/industries/restaurants) o cualquier negocio donde el trabajo pasa frente a ti, empieza esta semana con el paso uno. Si quieres saber dónde más está perdiendo gente tu presencia en internet, el [Growth Score](/growth-score) es gratis: 12 preguntas, cuatro minutos. Si quieres que una persona revise tus redes, tu sitio web y tu perfil de Google y te diga qué arreglar primero, el [Diagnóstico](/diagnostic) cuesta $297, dura siete días y es una revisión humana con un entregable real.',
+        },
+      ],
+    },
+  },
+  {
+    slug: { en: 'google-core-update-december-dallas', es: 'actualizacion-central-google-diciembre-dallas' },
+    title: {
+      en: 'Google’s December core update is coming. What a Dallas business should do before it lands',
+      es: 'Google prepara su actualización de diciembre. Qué debe hacer un negocio en Dallas antes de que llegue',
+    },
+    excerpt: {
+      en: 'Google announced its December 2026 core update before releasing it, and said it targets longer, more complex questions. Four steps a Dallas–Fort Worth owner can take this week, and three things to ignore.',
+      es: 'Google anunció su actualización central de diciembre de 2026 antes de lanzarla, y dijo que apunta a preguntas más largas y complejas. Cuatro pasos para un dueño de Dallas–Fort Worth esta semana, y tres cosas que conviene ignorar.',
+    },
+    category: 'digital-marketing',
+    publishedAt: '2026-12-15',
+    readingTime: { en: '5 min read', es: '5 min de lectura' },
+    coverGradient: 'from-primary/20 to-secondary/20',
+    coverVariant: 'insight',
+    coverImage: coreUpdateCover,
+    coverAlt: {
+      en: 'A calm pale field of scattered smooth stones being gently re-sorted by a soft current; most drift and shift position, while one stone with a precise, complete shape settles firmly at the front, lit in warm orange.',
+      es: 'Un campo claro y sereno con piedras lisas dispersas que una corriente suave reacomoda; la mayoría se desplaza, mientras una piedra de forma precisa y completa se asienta firme al frente, iluminada en naranja cálido.',
+    },
+    author: 'hisbelis',
+    metaTitle: {
+      en: 'Google’s December Core Update: Dallas Prep | Astratta',
+      es: 'Actualización de Google de diciembre: Dallas | Astratta',
+    },
+    metaDescription: {
+      en: 'Google’s December 2026 core update targets longer questions and personalized results. What a Dallas business should save, fix and avoid before it lands.',
+      es: 'La actualización de diciembre 2026 de Google premia las respuestas a preguntas largas. Lo que un negocio en Dallas debe guardar, arreglar y evitar antes.',
+    },
+    body: {
+      en: [
+        {
+          kind: 'paragraph',
+          text: 'On November 24, Google did something it had never done before: it announced a core update before releasing it. The December 2026 core update, Google said, improves how its systems understand and rank relevant content, “including for longer and more complex questions,” and improves results for people who have personalization turned on. It applies in every country and language where Google Search runs. For a business in Dallas or anywhere in DFW, that means the rankings you have today are about to be re-scored.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Google has not given a start date. As of this writing, it had only said the update is scheduled for December and that a notice will go up on its Search Status Dashboard when the rollout begins. It follows the November core update, which ran from November 10 to 24, and a separate spam update on December 8 and 9. That is three ranking changes in five weeks, in the season when many local owners stop looking at their numbers.',
+        },
+        { kind: 'heading', text: 'Why this matters in Dallas–Fort Worth' },
+        {
+          kind: 'paragraph',
+          text: 'The local searches that bring in money are rarely two words anymore. People type, or say into their phone, things like “who replaces water-damaged hardwood in Plano and works with insurance” or “med spa in Frisco with Saturday lip filler consultations.” That is exactly the kind of longer, specific question Google says this update is built to rank better.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**The update rewards the page that answers the whole question, not the business with the biggest name.** A Richardson contractor with one page that says “Flooring services” competes badly against a smaller crew whose page names the material, the cities, the insurance process and the timeline. In a metro as spread out as DFW, with dozens of suburbs and as many competitors per trade, the specific page tends to win the specific search.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'The personalization half matters too. If you check your ranking by googling yourself on your own phone, you are seeing results shaped by your own history. Your customer in Arlington sees something else. That was already true; after this update, it becomes an even worse way to measure.',
+        },
+        {
+          kind: 'image',
+          variant: 'insight',
+          caption: 'Long questions pass through the page that answers all of them, not the one that answers part.',
+          src: coreUpdateCompleteAnswer,
+          alt: 'A long, winding muted-indigo thread crossing a pale field toward a row of small open gates; only one gate is shaped to fit the whole thread, and the thread passes cleanly through it, highlighted in warm orange.',
+        },
+        { kind: 'heading', text: 'What to do this week' },
+        {
+          kind: 'paragraph',
+          text: 'Four steps, in this order. None of them needs a developer, and the first one takes ten minutes.',
+        },
+        { kind: 'heading', text: '1. Save today’s numbers before the rollout starts' },
+        {
+          kind: 'paragraph',
+          text: 'Open Google Search Console, go to Performance, set the range to the last three months and export it. Do the same in your Google Business Profile: calls, website clicks and direction requests for the same period. Save both files with today’s date in the name.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**Without a before, you can’t read the after.** Google’s own guidance on core updates is to wait at least a week after a rollout finishes, then compare against a period before it started. If that baseline isn’t saved, January will be guesswork. If you have never set up Search Console, that is the first task, and it is free.',
+        },
+        {
+          kind: 'image',
+          variant: 'checklist',
+          caption: 'When everything moves, the number you saved today is the only fixed point.',
+          src: coreUpdateFixedMarker,
+          alt: 'A single warm-orange marker pole planted firmly in a pale landscape while soft indigo dunes around it shift and reshape as if blown by wind.',
+        },
+        { kind: 'heading', text: '2. Write down the five questions customers actually ask you' },
+        {
+          kind: 'paragraph',
+          text: 'Not keywords: questions. Pull them from the last month of calls, DMs, texts and estimate requests, the things people ask before they book. “Do you work in Prosper?” “How long does a full kitchen take?” “Do you offer financing?” Write five down, in the customer’s own words.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Then open your website and check whether each one is answered on the page for that service, not buried in a general FAQ or missing. We covered pulling these questions out of Search Console in [our post on AI Mode queries](/blog/ai-mode-search-console-dallas); this step is the offline version, and it works even with no data. **If the answer only lives in your head or your inbox, Google can’t rank it.**',
+        },
+        { kind: 'heading', text: '3. Give each service its own page that names the cities you serve' },
+        {
+          kind: 'paragraph',
+          text: 'If one page lists everything you do, the longer questions have nowhere to land. A roofer who does repairs, full replacements and storm claims needs three pages, each one saying what the job includes, roughly how long it takes, which cities it covers and how the quote works.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**One service, one page, one clear answer.** Name the cities: Plano, Frisco, McKinney, Garland, Irving, whichever are true for you. Do not create a page per suburb with the same text and the city swapped; that is the pattern spam updates are built to catch. One honest list of where you work, on each service page, is enough.',
+        },
+        { kind: 'heading', text: '4. Freeze big website changes until the rollout ends' },
+        {
+          kind: 'paragraph',
+          text: 'Once Google posts the start on its Status Dashboard, hold off on redesigns, URL changes, theme switches and mass deletions until it says the rollout is complete. The November update took two weeks. Small fixes, like adding an answer to a service page, are fine.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**If you change everything during the update, you will never know which change moved your numbers.** The point is not to stop working. It is to be able to read cause and effect in January.',
+        },
+        { kind: 'heading', text: 'What to ignore' },
+        {
+          kind: 'paragraph',
+          text: 'Ignore anyone selling “core update recovery” in December. Nothing has been measured yet, and a fix sold before the update lands is a fix for a problem nobody can see.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Ignore day-to-day ranking swings while the rollout runs. Positions move up and down for days before they settle, and a drop on Tuesday can reverse by Friday. Watch calls and form submissions, not position numbers.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Ignore the urge to publish dozens of blog posts or AI-written pages to “feed” the update. **More pages don’t answer the question better; the right page does.** Five honest answers on the pages you already have will do more than fifty thin articles.',
+        },
+        {
+          kind: 'quote',
+          text: 'Google is re-scoring how it answers long questions. Make sure the answer is on your page, not only in your inbox.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'If you want a quick read on where your website and Google profile are losing people before the update lands, the [Growth Score](/growth-score) is free: 12 questions, four minutes. If your site has one page doing the work of five, rebuilding that structure is what [Foundation](/foundation) is for. And if you want a person to go through your Search Console, your service pages and your Google Business Profile and tell you what to fix first, the [Diagnostic](/diagnostic) is $297, takes seven days and ends with a real deliverable.',
+        },
+      ],
+      es: [
+        {
+          kind: 'paragraph',
+          text: 'El 24 de noviembre Google hizo algo que nunca había hecho: anunció una actualización central antes de lanzarla. Según Google, la actualización de diciembre de 2026 mejora cómo sus sistemas entienden y posicionan el contenido relevante, “incluidas las preguntas más largas y complejas”, y afina los resultados para quienes tienen activada la personalización. Aplica en todos los países e idiomas donde funciona el buscador. Para un negocio en Dallas o en cualquier punto de DFW, quiere decir que las posiciones que tienes hoy se van a volver a calificar.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Google no ha dado fecha de inicio. Al cierre de este artículo solo había dicho que llegaría en diciembre y que publicará el aviso en su Search Status Dashboard el día que arranque. Viene justo después de la actualización central de noviembre, que corrió del 10 al 24, y de una actualización contra spam aparte el 8 y 9 de diciembre. Son tres cambios de ranking en cinco semanas, en plena temporada en la que muchos dueños dejan de mirar sus números.',
+        },
+        { kind: 'heading', text: 'Por qué importa en Dallas–Fort Worth' },
+        {
+          kind: 'paragraph',
+          text: 'Las búsquedas locales que traen dinero ya casi nunca son de dos palabras. La gente escribe, o le dicta al teléfono, cosas como “quién cambia piso de madera dañado por agua en Plano y trabaja con el seguro” o “med spa en Frisco con consultas de relleno de labios los sábados”. Ese es justo el tipo de pregunta larga y específica que Google dice que esta actualización va a posicionar mejor.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**La actualización premia a la página que contesta la pregunta completa, no al negocio con el nombre más grande.** Un contratista de Richardson con una sola página que dice “Servicios de pisos” compite mal contra un equipo más pequeño cuya página nombra el material, las ciudades, el trámite con el seguro y los tiempos. En un área tan extendida como DFW, con decenas de suburbios y otros tantos competidores por oficio, la página específica suele quedarse con la búsqueda específica.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'La parte de personalización también pesa. Si revisas tu posición buscándote desde tu propio teléfono, ves resultados moldeados por tu historial. Tu cliente en Arlington ve otra cosa. Eso ya pasaba; después de esta actualización, esa forma de medir sirve todavía menos.',
+        },
+        {
+          kind: 'image',
+          variant: 'insight',
+          caption: 'Una pregunta larga pasa por la página que la responde entera, no por la que responde un pedazo.',
+          src: coreUpdateCompleteAnswer,
+          alt: 'Un hilo largo y sinuoso color índigo apagado cruza un campo claro hacia una fila de pequeñas puertas abiertas; solo una tiene la forma del hilo completo, y el hilo la atraviesa limpio, resaltado en naranja cálido.',
+        },
+        { kind: 'heading', text: 'Qué hacer esta semana' },
+        {
+          kind: 'paragraph',
+          text: 'Cuatro pasos, en este orden. Ninguno necesita programador y el primero toma diez minutos.',
+        },
+        { kind: 'heading', text: '1. Guarda tus números de hoy antes de que empiece' },
+        {
+          kind: 'paragraph',
+          text: 'Entra a Google Search Console, abre Rendimiento, elige los últimos tres meses y exporta. Haz lo mismo en tu Perfil de Negocio de Google: llamadas, clics al sitio web y solicitudes de cómo llegar en el mismo periodo. Guarda los dos archivos con la fecha de hoy en el nombre.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**Sin un antes, no hay forma de leer el después.** La propia guía de Google sobre actualizaciones centrales recomienda esperar al menos una semana después de que termine y comparar contra un periodo anterior al inicio. Si no guardas ese punto de partida, enero va a ser pura adivinanza. Si nunca configuraste Search Console, esa es la primera tarea, y es gratis.',
+        },
+        {
+          kind: 'image',
+          variant: 'checklist',
+          caption: 'Cuando todo se mueve, el número que guardas hoy es lo único que no cambia.',
+          src: coreUpdateFixedMarker,
+          alt: 'Un solo poste marcador naranja cálido clavado firme en un paisaje claro, mientras a su alrededor unas dunas suaves color índigo se desplazan y cambian de forma como movidas por el viento.',
+        },
+        { kind: 'heading', text: '2. Anota las cinco preguntas que tus clientes sí te hacen' },
+        {
+          kind: 'paragraph',
+          text: 'No palabras clave: preguntas. Sácalas del último mes de llamadas, mensajes directos, WhatsApp y solicitudes de presupuesto; lo que la gente pregunta antes de contratar. “¿Trabajan en Prosper?” “¿Cuánto tarda una cocina completa?” “¿Ofrecen financiamiento?” Escribe cinco, con las palabras exactas del cliente.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Después abre tu sitio y revisa si cada una tiene respuesta en la página de ese servicio, no enterrada en unas preguntas frecuentes genéricas ni ausente. En [nuestro artículo sobre las consultas del Modo IA](/blog/ai-mode-search-console-dallas) explicamos cómo sacar estas preguntas de Search Console; este paso es la versión sin datos, y funciona igual. **Si la respuesta solo vive en tu cabeza o en tu bandeja de entrada, Google no la puede posicionar.**',
+        },
+        { kind: 'heading', text: '3. Dale a cada servicio su propia página, con las ciudades donde trabajas' },
+        {
+          kind: 'paragraph',
+          text: 'Si una sola página enumera todo lo que haces, las preguntas largas no tienen dónde aterrizar. Un techador que hace reparaciones, techos completos y reclamos por tormenta necesita tres páginas, y cada una debe decir qué incluye el trabajo, cuánto tarda más o menos, qué ciudades cubre y cómo funciona el presupuesto.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**Un servicio, una página, una respuesta clara.** Nombra las ciudades: Plano, Frisco, McKinney, Garland, Irving, las que de verdad atiendas. No inventes una página por suburbio con el mismo texto y la ciudad cambiada: es justo lo que las actualizaciones contra spam están hechas para detectar. Con una lista honesta de dónde trabajas, en cada página de servicio, basta.',
+        },
+        { kind: 'heading', text: '4. Congela los cambios grandes del sitio hasta que termine' },
+        {
+          kind: 'paragraph',
+          text: 'Cuando Google publique el inicio en su Status Dashboard, aplaza rediseños, cambios de URL, plantillas nuevas y borrados masivos hasta que anuncie que terminó. La actualización de noviembre tardó dos semanas. Los arreglos pequeños, como añadir una respuesta a una página de servicio, sí se pueden hacer.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**Si lo cambias todo durante la actualización, nunca vas a saber qué cambio movió tus números.** La idea no es dejar de trabajar, sino poder leer causa y efecto en enero.',
+        },
+        { kind: 'heading', text: 'Qué ignorar' },
+        {
+          kind: 'paragraph',
+          text: 'Ignora a quien te venda “recuperación de la actualización” en diciembre. Todavía no se ha medido nada, y un arreglo vendido antes de que llegue la actualización es un arreglo para un problema que nadie puede ver.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Ignora los altibajos diarios de posición mientras dura el despliegue. Las posiciones suben y bajan durante días antes de asentarse, y una caída del martes puede revertirse el viernes. Mira llamadas y formularios, no el número de posición.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Ignora las ganas de publicar decenas de artículos o páginas escritas con IA para “alimentar” la actualización. **Más páginas no contestan mejor la pregunta; la página correcta sí.** Cinco respuestas honestas en las páginas que ya tienes valen más que cincuenta artículos vacíos.',
+        },
+        {
+          kind: 'quote',
+          text: 'Google está volviendo a calificar cómo responde a las preguntas largas. Asegúrate de que la respuesta esté en tu página, no solo en tu bandeja de entrada.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Si quieres una lectura rápida de dónde tu sitio y tu perfil de Google están perdiendo gente antes de que llegue la actualización, el [Growth Score](/growth-score) es gratis: 12 preguntas, cuatro minutos. Si tu sitio tiene una sola página haciendo el trabajo de cinco, reconstruir esa estructura es para lo que existe [Foundation](/foundation). Y si quieres que una persona revise tu Search Console, tus páginas de servicio y tu Perfil de Negocio y te diga qué arreglar primero, el [Diagnóstico](/diagnostic) cuesta $297, dura siete días y termina con un entregable real.',
         },
       ],
     },
