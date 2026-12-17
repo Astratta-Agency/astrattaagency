@@ -117,6 +117,9 @@ import bilingualSiteQueryCount from '@/assets/blog/bilingual-customers-one-langu
 import productPhotosCover from '@/assets/blog/product-photos-no-reach-dallas-cover.webp'
 import productPhotosStillCatalog from '@/assets/blog/product-photos-no-reach-dallas-still-catalog.webp'
 import productPhotosShareRipple from '@/assets/blog/product-photos-no-reach-dallas-share-ripple.webp'
+import oldDomainCover from '@/assets/blog/old-domain-template-site-dallas-cover.webp'
+import oldDomainOneAddress from '@/assets/blog/old-domain-template-site-dallas-one-address.webp'
+import oldDomainRealFingerprint from '@/assets/blog/old-domain-template-site-dallas-real-fingerprint.webp'
 export type AuthorId = keyof typeof AUTHORS
 
 export type ResolvedAuthor = { name: string; role: string }
@@ -5739,6 +5742,262 @@ export const BLOG_POSTS: BlogPostSource[] = [
         {
           kind: 'paragraph',
           text: 'Si tienes un [restaurante](/industries/restaurants) o cualquier negocio donde el trabajo pasa frente a ti, empieza esta semana con el paso uno. Si quieres saber dónde más está perdiendo gente tu presencia en internet, el [Growth Score](/growth-score) es gratis: 12 preguntas, cuatro minutos. Si quieres que una persona revise tus redes, tu sitio web y tu perfil de Google y te diga qué arreglar primero, el [Diagnóstico](/diagnostic) cuesta $297, dura siete días y es una revisión humana con un entregable real.',
+        },
+      ],
+    },
+  },
+  {
+    slug: { en: 'old-domain-template-site-dallas', es: 'dominio-viejo-sitio-plantilla-dallas' },
+    title: {
+      en: 'Two websites, zero sales: the old domain holding back your Dallas business',
+      es: 'Dos sitios web, cero ventas: el dominio viejo que frena tu negocio en Dallas',
+    },
+    excerpt: {
+      en: 'You paid for a website that brings in nothing, and an old one of yours is still online. Five fixes a Dallas–Fort Worth owner can make without hiring anyone, and the Search Console number that proves they worked.',
+      es: 'Pagaste por un sitio web que no trae nada, y uno viejo tuyo sigue en internet. Cinco arreglos que un dueño de Dallas–Fort Worth puede hacer sin contratar a nadie, y el número de Search Console que prueba que funcionaron.',
+    },
+    category: 'web-conversion',
+    publishedAt: '2026-12-17',
+    readingTime: { en: '6 min read', es: '6 min de lectura' },
+    coverGradient: 'from-primary/20 to-secondary/20',
+    coverVariant: 'clarity',
+    coverImage: oldDomainCover,
+    coverAlt: {
+      en: 'Two identical pale doorways stand side by side on a calm field; one fades into a faint outline while a soft orange path bends away from it and runs into the other, which glows warmly.',
+      es: 'Dos puertas claras e idénticas, una junto a la otra, sobre un fondo sereno; una se desvanece en un contorno tenue mientras un camino naranja suave se aparta de ella y entra en la otra, que brilla con calidez.',
+    },
+    author: 'hisbelis',
+    metaTitle: {
+      en: 'Old Domain, Template Site, No Sales in Dallas | Astratta',
+      es: 'Dominio viejo y sitio de plantilla en Dallas | Astratta',
+    },
+    metaDescription: {
+      en: 'Dallas owners: an old domain still online and a template site split your traffic. Five fixes to make this week without an agency, and the number that proves it.',
+      es: 'Dueños en Dallas: un dominio viejo activo y un sitio de plantilla dividen tus visitas. Cinco arreglos para esta semana sin agencia y el número que lo comprueba.',
+    },
+    body: {
+      en: [
+        {
+          kind: 'paragraph',
+          text: 'Here is how owners put it: “I paid for a website and it brings in nothing. It looks like every other site in my industry, and somewhere out there is an old page of mine I can’t even log into anymore.” We hear it from contractors, retailers and service businesses in Dallas and across DFW, and it showed up in two of our recent audits.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Both times the problem had two halves. The current site was built on a generic template: stock photos, a headline that could belong to any company in any city. And an older site, on a different domain, was still live, still indexed by Google and still showing old information.',
+        },
+        { kind: 'heading', text: 'What actually causes it' },
+        {
+          kind: 'paragraph',
+          text: 'A forgotten domain splits your business in two. Google finds two sites with the same name, the same phone and similar services, and has to guess which one is the real business. Old links, old directory listings and years of history stay attached to the old address, while the new site starts close to zero.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**Two half-websites compete with each other, and the customer sometimes lands on the wrong half.** That is the one with last year’s prices, a phone number nobody answers or a service you stopped offering. They don’t call to ask which site is current. They call the next business on the list.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'The template causes the other half. When the main image is a stock photo of a handshake and the headline says “Quality service you can trust”, nothing on the page tells a visitor that this is a real business in Garland or Oak Cliff. People decide in seconds whether a site belongs to someone real, and stock photos answer that question the wrong way.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'None of this needs a new website to start fixing. Most of it is settings you already have, or can get back.',
+        },
+        {
+          kind: 'image',
+          variant: 'clarity',
+          caption: 'Two doors to the same business split the visits. One address keeps all of them.',
+          src: oldDomainOneAddress,
+          alt: 'Two pale arches on a calm field, one fading to a dotted outline, with a single orange line that leaves it and flows into the other arch, which is solid and lit.',
+        },
+        { kind: 'heading', text: '1. Find every domain and site that carries your name' },
+        {
+          kind: 'paragraph',
+          text: 'Open a private tab on your phone and search your business name, then your name plus Dallas. Scroll two pages and write down every website that is yours or looks like it. Then search your phone number in quotes; old sites often appear that way.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Next, find where your domains were bought. Search your email, including old inboxes, for receipts from GoDaddy, Namecheap, Squarespace, Wix or Google Domains. **You can’t fix a domain you don’t know you own, so the list comes before anything else.** If someone else registered it and you can’t log in, contact the registrar with proof of ownership to recover the account.',
+        },
+        { kind: 'heading', text: '2. Point the old domain at the real one, permanently' },
+        {
+          kind: 'paragraph',
+          text: 'In the registrar account that holds the old domain, look for “Forwarding” or “Domain forwarding”. Enter the address of the site you use today and choose the permanent option, usually labeled 301. If the old site still lives on a builder like Wix or Squarespace, unpublish it there first, then set the forward.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'A permanent redirect tells Google the move is for good, so the history of the old address passes to the new one instead of competing with it. **Don’t let the old domain expire to save a few dollars a year; anyone can buy it and keep your name.** Google’s own site-move guide recommends keeping redirects in place as long as possible, generally at least a year. Renew it and leave the forward on.',
+        },
+        { kind: 'heading', text: '3. Tell Google the address changed' },
+        {
+          kind: 'paragraph',
+          text: 'If you can, add both domains to Google Search Console, which is free, and verify each one through its registrar. Then open the old domain’s property, go to Settings and use the Change of Address tool to point it at the new site. It only works once the redirect from step two is live.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**The redirect moves visitors; the Change of Address tool tells Google to move its records too.** It doesn’t make the old pages vanish overnight, but it speeds up the switch. If you can’t verify the old domain, skip this step; the redirect alone still does most of the work.',
+        },
+        { kind: 'heading', text: '4. Update every link to the one domain that stays' },
+        {
+          kind: 'paragraph',
+          text: 'Now make sure every road leads to the same place. Check the website field on your Google Business Profile, Instagram, Facebook, TikTok, Yelp, Nextdoor and any directory you’re listed in. Add your email signature, your invoices and your printed materials the next time you reorder them.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**Every link still pointing at the old address makes the redirect do work it shouldn’t have to.** Replace the old domain everywhere you can edit it yourself. If your Google profile has no website link at all, our post on [the missing website link](/blog/gbp-missing-website-link-dallas) walks through that ten-minute fix.',
+        },
+        { kind: 'heading', text: '5. Swap stock photos for real ones from your business' },
+        {
+          kind: 'paragraph',
+          text: 'Go through your site page by page and mark every image you didn’t take. A quick test: search the main photo with Google Lens. If it shows up on dozens of other sites, it says nothing about yours. Replace each one with a phone photo of your team, your location, your work or your product, shot in daylight.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**A real photo proves what a stock image can’t: that this business exists, here, with these people.** You don’t need a photographer to start. Clean the lens, shoot horizontally for wide banners and keep the background simple. One honest photo of your crew on a job does more than a polished picture of strangers shaking hands.',
+        },
+        {
+          kind: 'image',
+          variant: 'insight',
+          caption: 'A template looks like everyone. Your own photos make it look like you.',
+          src: oldDomainRealFingerprint,
+          alt: 'A grid of identical pale indigo squares on a calm field, with one square replaced by a warm orange shape that carries a soft, irregular fingerprint-like texture.',
+        },
+        { kind: 'heading', text: 'How to measure it' },
+        {
+          kind: 'paragraph',
+          text: 'The number to watch is branded search in Google Search Console: impressions and clicks for searches that include your business name. Open the current domain’s property, go to Performance, then Search results. Add a Query filter that contains your business name and compare the last 28 days with the previous period.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**When the old domain stops competing, the clicks for your own name should land on the site you actually control.** Check it every two weeks for two months. As a second check, search site: followed by your old domain in Google; the number of old pages listed should shrink as Google processes the redirect. Write down the date of each change so you can match it to the chart.',
+        },
+        { kind: 'heading', text: 'What not to do' },
+        {
+          kind: 'paragraph',
+          text: 'Don’t delete the old domain or let it lapse; redirect it and renew it. Don’t pay for a full redesign before you have done these five steps; **a new template on top of a split business is the same problem with a fresh coat of paint.**',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Don’t copy a competitor’s text to replace your template copy; it makes you look more like everyone else, not less. Don’t use AI-generated photos of people who don’t work for you. And don’t change ten things in one day, then guess which one worked.',
+        },
+        {
+          kind: 'quote',
+          text: 'A website that could belong to anyone ends up working for no one.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'If you run a [home improvement business](/industries/home-improvement) or any business where the work is easy to photograph, start with step one this week. If you want to know where else your online presence is losing people, the [Growth Score](/growth-score) is free: 12 questions, four minutes. If you want a person to go through your domains, your website and your Google profile and tell you what to fix first, the [Diagnostic](/diagnostic) is a $297, seven-day human review with a real deliverable.',
+        },
+      ],
+      es: [
+        {
+          kind: 'paragraph',
+          text: 'Así lo cuentan los dueños: “Pagué por un sitio web y no me trae nada. Se ve igual que todos los de mi rubro, y por ahí anda una página vieja mía a la que ya ni puedo entrar.” Lo oímos de contratistas, tiendas y negocios de servicios en Dallas y todo DFW, y apareció en dos de nuestras auditorías recientes.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Las dos veces el problema tenía dos mitades. El sitio actual estaba hecho sobre una plantilla genérica: fotos de banco de imágenes y un título que le servía a cualquier empresa de cualquier ciudad. Y un sitio más viejo, en otro dominio, seguía activo, seguía apareciendo en Google y seguía mostrando información vieja.',
+        },
+        { kind: 'heading', text: 'Qué lo causa de verdad' },
+        {
+          kind: 'paragraph',
+          text: 'Un dominio olvidado parte tu negocio en dos. Google encuentra dos sitios con el mismo nombre, el mismo teléfono y servicios parecidos, y tiene que adivinar cuál es el negocio de verdad. Los enlaces viejos, los listados en directorios y años de historia se quedan pegados a la dirección vieja, mientras el sitio nuevo arranca casi de cero.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**Dos medios sitios compiten entre sí, y a veces el cliente cae en la mitad equivocada.** Esa es la que tiene los precios del año pasado, un teléfono que nadie contesta o un servicio que ya no ofreces. El cliente no llama a preguntar cuál sitio es el bueno. Llama al siguiente negocio de la lista.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'La plantilla causa la otra mitad. Cuando la imagen principal es una foto de banco de dos personas dándose la mano y el título dice “Servicio de calidad en el que puedes confiar”, nada en la página le dice al visitante que este es un negocio real en Garland o en Oak Cliff. La gente decide en segundos si un sitio es de alguien real, y las fotos de banco responden esa pregunta al revés.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Nada de esto necesita un sitio nuevo para empezar a arreglarse. Casi todo son ajustes a los que ya tienes acceso, o que puedes recuperar.',
+        },
+        {
+          kind: 'image',
+          variant: 'clarity',
+          caption: 'Dos puertas al mismo negocio dividen las visitas. Una sola dirección se queda con todas.',
+          src: oldDomainOneAddress,
+          alt: 'Dos arcos claros sobre un fondo sereno, uno desvaneciéndose en un contorno punteado, con una sola línea naranja que sale de él y fluye hacia el otro arco, sólido e iluminado.',
+        },
+        { kind: 'heading', text: '1. Encuentra todos los dominios y sitios que llevan tu nombre' },
+        {
+          kind: 'paragraph',
+          text: 'Abre una pestaña privada en el celular y busca el nombre de tu negocio, y luego el nombre más Dallas. Revisa dos páginas de resultados y anota cada sitio que sea tuyo o lo parezca. Después busca tu número de teléfono entre comillas; los sitios viejos suelen aparecer así.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Luego averigua dónde se compraron tus dominios. Busca en tu correo, incluidos los buzones viejos, recibos de GoDaddy, Namecheap, Squarespace, Wix o Google Domains. **No puedes arreglar un dominio que no sabes que tienes, así que la lista va antes que todo.** Si lo registró otra persona y no puedes entrar, contacta al registrador con prueba de que el negocio es tuyo para recuperar la cuenta.',
+        },
+        { kind: 'heading', text: '2. Manda el dominio viejo al bueno, de forma permanente' },
+        {
+          kind: 'paragraph',
+          text: 'En la cuenta del registrador donde está el dominio viejo, busca “Reenvío” o “Redirección de dominio” (a veces aparece como “Forwarding”). Escribe la dirección del sitio que usas hoy y elige la opción permanente, casi siempre marcada como 301. Si el sitio viejo todavía vive en Wix o Squarespace, despublícalo ahí primero y después activa el reenvío.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Una redirección permanente le dice a Google que el cambio es definitivo, así que la historia de la dirección vieja pasa a la nueva en vez de competir con ella. **No dejes vencer el dominio viejo por ahorrarte unos dólares al año: cualquiera puede comprarlo y quedarse con tu nombre.** La propia guía de Google para mudar un sitio recomienda mantener las redirecciones todo el tiempo posible, en general al menos un año. Renuévalo y deja el reenvío activo.',
+        },
+        { kind: 'heading', text: '3. Avísale a Google que cambiaste de dirección' },
+        {
+          kind: 'paragraph',
+          text: 'Si puedes, agrega los dos dominios a Google Search Console, que es gratis, y verifica cada uno desde su registrador. Luego abre la propiedad del dominio viejo, entra a Configuración y usa la herramienta de Cambio de dirección para apuntarla al sitio nuevo. Solo funciona cuando la redirección del paso dos ya está activa.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**La redirección mueve a los visitantes; la herramienta de Cambio de dirección le pide a Google que mueva también sus registros.** No hace desaparecer las páginas viejas de un día para otro, pero acelera el cambio. Si no puedes verificar el dominio viejo, sáltate este paso: la redirección sola ya hace casi todo el trabajo.',
+        },
+        { kind: 'heading', text: '4. Cambia todos los enlaces al único dominio que se queda' },
+        {
+          kind: 'paragraph',
+          text: 'Ahora asegúrate de que todos los caminos lleven al mismo lugar. Revisa el campo de sitio web en tu Perfil de Negocio de Google, Instagram, Facebook, TikTok, Yelp, Nextdoor y cualquier directorio donde aparezcas. Suma tu firma de correo, tus facturas y tu material impreso la próxima vez que lo mandes a hacer.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**Cada enlace que todavía apunta a la dirección vieja obliga a la redirección a hacer un trabajo que no le toca.** Cambia el dominio viejo en todo lo que puedas editar tú mismo. Si tu perfil de Google ni siquiera tiene enlace al sitio web, nuestro artículo sobre [el enlace al sitio web que falta](/blog/gbp-missing-website-link-dallas) explica ese arreglo de diez minutos.',
+        },
+        { kind: 'heading', text: '5. Cambia las fotos de banco por fotos reales de tu negocio' },
+        {
+          kind: 'paragraph',
+          text: 'Recorre tu sitio página por página y marca cada imagen que no tomaste tú. Una prueba rápida: busca la foto principal con Google Lens. Si aparece en decenas de sitios, no dice nada del tuyo. Reemplaza cada una con una foto de celular de tu equipo, tu local, tu trabajo o tu producto, tomada con luz de día.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**Una foto real prueba lo que ninguna foto de banco puede: que este negocio existe, aquí, con estas personas.** No necesitas un fotógrafo para empezar. Limpia el lente, toma las fotos en horizontal para los banners anchos y busca un fondo sencillo. Una foto honesta de tu equipo en plena obra hace más que una imagen pulida de desconocidos dándose la mano.',
+        },
+        {
+          kind: 'image',
+          variant: 'insight',
+          caption: 'Una plantilla se parece a todos. Tus propias fotos hacen que se parezca a ti.',
+          src: oldDomainRealFingerprint,
+          alt: 'Una cuadrícula de cuadrados índigo claros e idénticos sobre un fondo sereno, con un cuadrado reemplazado por una forma naranja cálida con una textura suave e irregular, parecida a una huella digital.',
+        },
+        { kind: 'heading', text: 'Cómo se mide' },
+        {
+          kind: 'paragraph',
+          text: 'El número que tienes que mirar son las búsquedas de marca en Google Search Console: impresiones y clics de búsquedas que incluyen el nombre de tu negocio. Abre la propiedad del dominio actual, entra a Rendimiento y luego a Resultados de búsqueda. Agrega un filtro de Consulta que contenga el nombre de tu negocio y compara los últimos 28 días con el periodo anterior.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**Cuando el dominio viejo deja de competir, los clics por tu propio nombre deberían llegar al sitio que tú controlas.** Revísalo cada dos semanas durante dos meses. Como segunda prueba, busca en Google site: seguido de tu dominio viejo; la cantidad de páginas viejas que aparecen debería bajar a medida que Google procesa la redirección. Anota la fecha de cada cambio para compararla con la gráfica.',
+        },
+        { kind: 'heading', text: 'Qué no hacer' },
+        {
+          kind: 'paragraph',
+          text: 'No borres el dominio viejo ni lo dejes vencer: redirígelo y renuévalo. No pagues un rediseño completo antes de haber hecho estos cinco pasos: **una plantilla nueva encima de un negocio partido en dos es el mismo problema con otra mano de pintura.**',
+        },
+        {
+          kind: 'paragraph',
+          text: 'No copies el texto de un competidor para reemplazar el de la plantilla: te hace parecer más igual a todos, no menos. No uses fotos hechas con IA de personas que no trabajan contigo. Y no cambies diez cosas en un solo día para después adivinar cuál funcionó.',
+        },
+        {
+          kind: 'quote',
+          text: 'Un sitio web que podría ser de cualquiera termina trabajando para nadie.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Si tienes un [negocio de remodelación](/industries/home-improvement) o cualquier negocio donde el trabajo se puede fotografiar, empieza esta semana con el paso uno. Si quieres saber dónde más está perdiendo gente tu presencia en internet, el [Growth Score](/growth-score) es gratis: 12 preguntas, cuatro minutos. Si quieres que una persona revise tus dominios, tu sitio web y tu perfil de Google y te diga qué arreglar primero, el [Diagnóstico](/diagnostic) cuesta $297, dura siete días y es una revisión humana con un entregable real.',
         },
       ],
     },
