@@ -1,0 +1,7 @@
+IMAGES_FAIL
+https://github.com/Astratta-Agency/astrattaagency/actions/runs/50060316785
+--- últimas 40 líneas del paso de imágenes ---
+Modelo: gemini-3.1-flash-image
+Post: old-domain-template-site-dallas
+  · old-domain-template-site-dallas-cover.webp … 
+✗ Gemini 402: {"error":{"message":"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ","code":"payment_required"}}
