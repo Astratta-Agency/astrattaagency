@@ -1,0 +1,15 @@
+{
+  "cover": {
+    "concept": "A single horizontal row of evenly spaced discs like moons: the first ones are thin, faded muted-indigo outlines, partly dissolving, each slightly more complete than the last, until the final disc on the right, which is solid accent orange, crisp and whole. Wide empty space above and below."
+  },
+  "inline": [
+    {
+      "name": "stopped-page",
+      "concept": "A thin curved path crossing a pale field. A solid accent-orange circle has moved far ahead along the path, while a faded muted-indigo outline of the very same circle remains behind at the starting point, like a snapshot that never caught up."
+    },
+    {
+      "name": "one-page-current",
+      "concept": "A calm grid of pale, thinly outlined rectangles, all identical and slightly faded, with one single rectangle near the center filled in solid accent orange and drawn with sharper, more complete inner geometric lines, clearly the only one brought up to date."
+    }
+  ]
+}

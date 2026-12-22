@@ -117,6 +117,9 @@ import bilingualSiteQueryCount from '@/assets/blog/bilingual-customers-one-langu
 import productPhotosCover from '@/assets/blog/product-photos-no-reach-dallas-cover.webp'
 import productPhotosStillCatalog from '@/assets/blog/product-photos-no-reach-dallas-still-catalog.webp'
 import productPhotosShareRipple from '@/assets/blog/product-photos-no-reach-dallas-share-ripple.webp'
+import freshnessCover from '@/assets/blog/google-freshness-update-january-dallas-cover.webp'
+import freshnessStoppedPage from '@/assets/blog/google-freshness-update-january-dallas-stopped-page.webp'
+import freshnessOnePage from '@/assets/blog/google-freshness-update-january-dallas-one-page-current.webp'
 export type AuthorId = keyof typeof AUTHORS
 
 export type ResolvedAuthor = { name: string; role: string }
@@ -5739,6 +5742,242 @@ export const BLOG_POSTS: BlogPostSource[] = [
         {
           kind: 'paragraph',
           text: 'Si tienes un [restaurante](/industries/restaurants) o cualquier negocio donde el trabajo pasa frente a ti, empieza esta semana con el paso uno. Si quieres saber dónde más está perdiendo gente tu presencia en internet, el [Growth Score](/growth-score) es gratis: 12 preguntas, cuatro minutos. Si quieres que una persona revise tus redes, tu sitio web y tu perfil de Google y te diga qué arreglar primero, el [Diagnóstico](/diagnostic) cuesta $297, dura siete días y es una revisión humana con un entregable real.',
+        },
+      ],
+    },
+  },
+  {
+    slug: { en: 'google-freshness-update-january-dallas', es: 'actualizacion-google-enero-contenido-vigente-dallas' },
+    title: {
+      en: 'Google’s January update looks at freshness. What a Dallas business should fix first',
+      es: 'Google va a mirar qué tan vigente está tu sitio. Qué debe corregir primero un negocio en Dallas',
+    },
+    excerpt: {
+      en: 'Google has announced a January 2027 core update that weighs freshness. For a Dallas–Fort Worth business, the job is not publishing more. It is removing what stopped being true: old hours, old prices, expired promos.',
+      es: 'Google anunció para enero de 2027 una actualización que toma en cuenta la vigencia del contenido. Para un negocio en Dallas–Fort Worth, la tarea no es publicar más, sino quitar lo que dejó de ser cierto: horarios, precios y promociones vencidas.',
+    },
+    category: 'digital-marketing',
+    publishedAt: '2026-12-22',
+    readingTime: { en: '5 min read', es: '5 min de lectura' },
+    coverGradient: 'from-primary/20 to-secondary/20',
+    coverVariant: 'checklist',
+    coverImage: freshnessCover,
+    coverAlt: {
+      en: 'A row of thin indigo outlined discs fading from left to right like old moons, with one solid orange disc at the end, crisp and complete.',
+      es: 'Una fila de discos de contorno índigo delgado que se desvanecen como lunas viejas y, al final, un disco naranja sólido, nítido y completo.',
+    },
+    author: 'hisbelis',
+    metaTitle: {
+      en: 'Google’s January 2027 Update: Dallas Guide | Astratta',
+      es: 'Google en enero 2027: guía para Dallas | Astratta',
+    },
+    metaDescription: {
+      en: 'Google’s January 2027 core update weighs freshness. What a Dallas business should correct on its website and Google profile first, and which advice to ignore.',
+      es: 'La actualización de Google de enero 2027 toma en cuenta la vigencia. Qué debe corregir primero un negocio en Dallas en su web y su perfil, y qué ignorar.',
+    },
+    body: {
+      en: [
+        {
+          kind: 'paragraph',
+          text: 'On December 16, Google announced its next core update before releasing it. The January 2027 update, it said, focuses on how its systems evaluate content, “including freshness,” especially when people ask longer, more complex questions. For a business in Dallas or anywhere in DFW, that puts a plain question on the table: is what your website says still true?',
+        },
+        {
+          kind: 'paragraph',
+          text: 'There is no exact start date, and Google hasn’t explained how it will judge freshness. The notice came while the December core update was still running. That one started on December 2 and finished on December 18, so many local businesses are about to go through two ranking changes back to back.',
+        },
+        { kind: 'heading', text: 'Why it matters in Dallas–Fort Worth' },
+        {
+          kind: 'paragraph',
+          text: 'Most local websites are written once, at launch, and then left alone. The business keeps moving. Prices go up, a second crew starts covering Frisco and Prosper, Saturday hours disappear, a service gets dropped. The website still describes the company as it was on launch day.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Longer questions expose that gap. Someone asking “who does same-week water heater replacement in Garland and is open Saturday” needs three facts, and all three can expire. **A page can be well written and still be wrong, and wrong costs you the customer with or without an update.**',
+        },
+        {
+          kind: 'paragraph',
+          text: 'That is why this is worth your time even if your rankings never move. A family that drives across Carrollton to a restaurant that closed early for the holidays doesn’t blame Google. They blame the restaurant.',
+        },
+        {
+          kind: 'image',
+          variant: 'clarity',
+          caption: 'Your business kept moving. The page stayed where you left it.',
+          src: freshnessStoppedPage,
+          alt: 'A solid orange circle moving ahead along a thin curved line, while a faded indigo outline of the same circle stays behind at the start of the path.',
+        },
+        { kind: 'heading', text: 'What to do this week' },
+        {
+          kind: 'paragraph',
+          text: 'Three steps, in this order. You can do the first one today from your phone.',
+        },
+        { kind: 'heading', text: '1. Correct everything that has an expiration date' },
+        {
+          kind: 'paragraph',
+          text: 'Start with your Google Business Profile. Set special hours for Christmas Eve, Christmas Day, New Year’s Eve and New Year’s Day, even if you are open as usual. Then check the phone number, the service list and the areas you cover. If the profile and the website disagree, [fix the outdated profile](/blog/outdated-google-profile-dfw) first, because that is what people see before they reach your site.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Now read your website out loud, page by page, and stop at every fact with a shelf life: prices, “starting at” ranges, hours, financing terms, warranties, team members, cities served and any promo with a date. **Delete what is over, correct what changed, and leave alone what is still true.** A Black Friday banner in January tells a visitor that nobody is watching the store.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Finish with the places everyone forgets: the Instagram bio, the Yelp and Apple Maps listings, the automatic reply on your contact form and the voicemail greeting. Old hours survive there for years. Write down one phone number, one address and one schedule, and make every place match that note.',
+        },
+        { kind: 'heading', text: '2. Update the one page that brings in the most money' },
+        {
+          kind: 'paragraph',
+          text: 'Don’t spread the work across twenty pages. Pick the service that pays your bills and open its page. Ask what you know about that job today that you didn’t know when the page was written.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'For a [home improvement](/industries/home-improvement) company, that could be current lead times, the material customers now ask for, how the insurance step works and photos from a job finished this fall. For a med spa, it could be who performs each treatment today and what a first visit includes.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Then add the two or three questions customers asked you most this month, answered in full. **A real update changes what the reader learns, not just the date at the top.** If someone who read the page last year would find nothing new, you haven’t updated it yet.',
+        },
+        {
+          kind: 'image',
+          variant: 'checklist',
+          caption: 'One page brought up to date does more than twenty pages touched up.',
+          src: freshnessOnePage,
+          alt: 'A calm grid of pale outlined rectangles, with a single rectangle near the center filled in solid orange and drawn with sharper, more complete inner lines.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Then give the page an owner and a date. One person reads it on the first Monday of each quarter with the current price list in hand. It takes twenty minutes, and it keeps you from doing this whole cleanup again next December.',
+        },
+        { kind: 'heading', text: '3. Save your numbers, and read December with care' },
+        {
+          kind: 'paragraph',
+          text: 'Export the last three months from Search Console, and note the calls, website clicks and direction requests in your Google profile. Google’s guidance is to wait at least a full week after a core update ends before you analyze it. For the December update, that means December 25 at the earliest.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'There is a catch this time. Google suggests comparing against the week before the update began. That week included Thanksgiving, and the first week after it ended includes Christmas. **If your traffic is down right now, the calendar may explain it better than Google does.** Look at the same weeks last year too before you decide something broke.',
+        },
+        { kind: 'heading', text: 'What to ignore' },
+        {
+          kind: 'paragraph',
+          text: 'Ignore the advice to change the date on every page. Google’s own guidance on helpful content lists changing dates to make pages seem fresh, when the content hasn’t substantially changed, as a warning sign. **A new date on an old answer is still an old answer.**',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Ignore the push to publish daily, too. Nothing in Google’s notice says that volume counts as freshness. A roofer with six accurate service pages doesn’t need sixty blog posts by February.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'And ignore anyone selling a “freshness fix” with guaranteed rankings. The update hasn’t started, and Google hasn’t said which pages will gain or lose.',
+        },
+        {
+          kind: 'quote',
+          text: 'Fresh doesn’t mean new. It means still true.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Put one hour on the calendar this week for step one and another in the first days of January for step two. If you want a quick read on where your online presence is losing people, the [Growth Score](/growth-score) is free: 12 questions, four minutes. If you want a person to go through your website and your Google profile and tell you what to correct first, the [Diagnostic](/diagnostic) costs $297, takes seven days and ends with a real deliverable.',
+        },
+      ],
+      es: [
+        {
+          kind: 'paragraph',
+          text: 'El 16 de diciembre, Google anunció su próxima actualización central antes de lanzarla. Según el aviso, la de enero de 2027 se enfoca en cómo sus sistemas evalúan el contenido, incluida su vigencia (“freshness”), sobre todo cuando la gente hace preguntas largas y complejas. Para un negocio en Dallas o en cualquier parte de DFW, la pregunta es sencilla: ¿lo que dice tu sitio web sigue siendo cierto?',
+        },
+        {
+          kind: 'paragraph',
+          text: 'No hay fecha exacta de inicio, y Google no ha explicado cómo va a medir esa vigencia. El aviso salió cuando la actualización de diciembre todavía estaba en marcha: empezó el 2 y terminó el 18. Muchos negocios locales van a pasar por dos cambios de posiciones casi seguidos.',
+        },
+        { kind: 'heading', text: 'Por qué importa en Dallas–Fort Worth' },
+        {
+          kind: 'paragraph',
+          text: 'Casi todos los sitios de negocios locales se escriben una vez, el día que se lanzan, y ahí se quedan. El negocio, en cambio, sigue andando. Suben los precios, entra otra cuadrilla que ya cubre Frisco y Prosper, se deja de abrir los sábados, un servicio desaparece. Y la página sigue contando cómo era la empresa el día que la estrenaste.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Las preguntas largas dejan ver esa distancia. Quien busca “quién cambia un calentador de agua esta misma semana en Garland y abre los sábados” necesita tres datos, y los tres caducan. **Una página puede estar bien escrita y aun así estar equivocada, y eso te cuesta el cliente con actualización o sin ella.**',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Por eso vale la pena hacerlo aunque tus posiciones no se muevan ni un lugar. La familia que cruza Carrollton para llegar a un restaurante que cerró temprano por las fiestas no se molesta con Google. Se molesta con el restaurante.',
+        },
+        {
+          kind: 'image',
+          variant: 'clarity',
+          caption: 'Tu negocio siguió avanzando. La página se quedó donde la dejaste.',
+          src: freshnessStoppedPage,
+          alt: 'Un círculo naranja sólido que avanza por una línea curva delgada, mientras el contorno índigo desvanecido del mismo círculo se queda atrás, al inicio del camino.',
+        },
+        { kind: 'heading', text: 'Qué hacer esta semana' },
+        {
+          kind: 'paragraph',
+          text: 'Son tres pasos y el orden importa. El primero lo puedes hacer hoy mismo desde el teléfono.',
+        },
+        { kind: 'heading', text: '1. Corrige todo lo que tiene fecha de vencimiento' },
+        {
+          kind: 'paragraph',
+          text: 'Empieza por tu Perfil de Negocio de Google. Pon los horarios especiales de Nochebuena, Navidad, fin de año y Año Nuevo, aunque abras como siempre. Después revisa el teléfono, la lista de servicios y las zonas que atiendes. Si el perfil dice una cosa y el sitio otra, [arregla primero el perfil desactualizado](/blog/outdated-google-profile-dfw): es lo que la gente ve antes de llegar a tu página.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Luego lee tu sitio en voz alta, página por página, y detente en cada dato que caduca: precios, rangos de “desde”, horarios, financiamiento, garantías, personas del equipo, ciudades y cualquier promoción con fecha. **Borra lo que ya terminó, corrige lo que cambió y no toques lo que sigue siendo cierto.** Un anuncio de Black Friday en enero le dice al visitante que nadie está atendiendo.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Termina con los lugares que todos olvidan: la biografía de Instagram, las fichas de Yelp y Apple Maps, la respuesta automática del formulario y el mensaje del buzón de voz. Ahí los horarios viejos sobreviven años. Anota un solo teléfono, una dirección y un horario, y haz que todo coincida con esa nota.',
+        },
+        { kind: 'heading', text: '2. Pon al día la página que más dinero te trae' },
+        {
+          kind: 'paragraph',
+          text: 'No repartas el esfuerzo entre veinte páginas. Elige el servicio que paga las cuentas, abre su página y pregúntate qué sabes hoy de ese trabajo que no sabías cuando la escribiste.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'En una empresa de [remodelación](/industries/home-improvement) pueden ser los tiempos de entrega actuales, el material que ahora piden los clientes, cómo funciona el trámite con el seguro y fotos de una obra terminada este otoño. En un med spa, quién aplica hoy cada tratamiento y qué incluye la primera visita.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Después agrega las dos o tres preguntas que más te hicieron este mes, con la respuesta completa. **Actualizar de verdad es cambiar lo que el lector aprende, no la fecha de arriba.** Si alguien que leyó la página hace un año no encuentra nada nuevo, todavía no la has actualizado.',
+        },
+        {
+          kind: 'image',
+          variant: 'checklist',
+          caption: 'Una página puesta al día rinde más que veinte retocadas.',
+          src: freshnessOnePage,
+          alt: 'Una cuadrícula tranquila de rectángulos de contorno pálido, con un solo rectángulo cerca del centro relleno de naranja sólido y con líneas interiores más nítidas y completas.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Y ponle responsable y fecha. Una persona la lee el primer lunes de cada trimestre con la lista de precios vigente en la mano. Son veinte minutos, y te ahorran repetir toda esta limpieza el próximo diciembre.',
+        },
+        { kind: 'heading', text: '3. Guarda tus números y lee diciembre con cuidado' },
+        {
+          kind: 'paragraph',
+          text: 'Exporta los últimos tres meses de Search Console y anota las llamadas, los clics al sitio y las solicitudes de cómo llegar de tu perfil de Google. Google recomienda esperar al menos una semana completa después de que termina una actualización central antes de analizarla. En la de diciembre, eso es a partir del 25.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Esta vez hay una trampa. Google sugiere comparar con la semana anterior al inicio, y esa semana cayó Thanksgiving; la primera semana después del cierre trae la Navidad. **Si hoy tienes menos visitas, puede que el calendario lo explique mejor que Google.** Mira también las mismas semanas del año pasado antes de concluir que algo se rompió.',
+        },
+        { kind: 'heading', text: 'Qué ignorar' },
+        {
+          kind: 'paragraph',
+          text: 'Ignora el consejo de cambiarle la fecha a todas las páginas. La propia guía de Google sobre contenido útil pone como señal de alerta cambiar fechas para que una página parezca reciente cuando el contenido casi no cambió. **Una respuesta vieja con fecha nueva sigue siendo una respuesta vieja.**',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Tampoco hagas caso a la presión de publicar todos los días. Nada en el aviso de Google dice que la cantidad cuente como vigencia. Un techador con seis páginas de servicio correctas no necesita sesenta artículos para febrero.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Y desconfía de quien te venda un “arreglo de vigencia” con posiciones garantizadas. La actualización no ha empezado y Google no ha dicho qué páginas van a subir o a bajar.',
+        },
+        {
+          kind: 'quote',
+          text: 'Vigente no quiere decir nuevo. Quiere decir que sigue siendo cierto.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Aparta una hora esta semana para el primer paso y otra en los primeros días de enero para el segundo. Si quieres una lectura rápida de dónde se te está yendo la gente en internet, el [Growth Score](/growth-score) es gratis: 12 preguntas, cuatro minutos. Si prefieres que una persona revise tu sitio y tu perfil de Google y te diga qué corregir primero, el [Diagnóstico](/diagnostic) cuesta $297, toma siete días y termina con un entregable real.',
         },
       ],
     },
