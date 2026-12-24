@@ -1,0 +1,15 @@
+{
+  "cover": {
+    "concept": "A wide pale field with a dense, crowded cluster of tall deep-indigo vertical bars packed tightly on the left, then a long, silent, completely empty stretch, and finally one small solitary warm-orange bar standing alone on the far right. The emptiness in the middle is the subject."
+  },
+  "inline": [
+    {
+      "name": "steady-floor",
+      "concept": "A calm, level deep-indigo horizontal line with small evenly spaced dots crosses the entire frame; above it a single tall, uneven warm-orange wave rises sharply and collapses before reaching the far side. The level line continues past it, unbroken."
+    },
+    {
+      "name": "closing-gap",
+      "concept": "Two groups of deep-indigo dots separated by a wide empty space on a pale field, with a sparse row of small warm-orange dots placed at perfectly even intervals crossing the space and joining both groups like stepping stones."
+    }
+  ]
+}

@@ -117,6 +117,9 @@ import bilingualSiteQueryCount from '@/assets/blog/bilingual-customers-one-langu
 import productPhotosCover from '@/assets/blog/product-photos-no-reach-dallas-cover.webp'
 import productPhotosStillCatalog from '@/assets/blog/product-photos-no-reach-dallas-still-catalog.webp'
 import productPhotosShareRipple from '@/assets/blog/product-photos-no-reach-dallas-share-ripple.webp'
+import postingBurstsCover from '@/assets/blog/posting-in-bursts-dallas-cover.webp'
+import postingBurstsSteadyFloor from '@/assets/blog/posting-in-bursts-dallas-steady-floor.webp'
+import postingBurstsClosingGap from '@/assets/blog/posting-in-bursts-dallas-closing-gap.webp'
 export type AuthorId = keyof typeof AUTHORS
 
 export type ResolvedAuthor = { name: string; role: string }
@@ -5739,6 +5742,246 @@ export const BLOG_POSTS: BlogPostSource[] = [
         {
           kind: 'paragraph',
           text: 'Si tienes un [restaurante](/industries/restaurants) o cualquier negocio donde el trabajo pasa frente a ti, empieza esta semana con el paso uno. Si quieres saber dónde más está perdiendo gente tu presencia en internet, el [Growth Score](/growth-score) es gratis: 12 preguntas, cuatro minutos. Si quieres que una persona revise tus redes, tu sitio web y tu perfil de Google y te diga qué arreglar primero, el [Diagnóstico](/diagnostic) cuesta $297, dura siete días y es una revisión humana con un entregable real.',
+        },
+      ],
+    },
+  },
+  {
+    slug: { en: 'posting-in-bursts-dallas', es: 'publicar-por-rachas-dallas' },
+    title: {
+      en: 'You post five videos in a week, then nothing for months: a fix for Dallas owners',
+      es: 'Subes cinco videos en una semana y luego nada por meses: el arreglo para dueños en Dallas',
+    },
+    excerpt: {
+      en: 'Posting in bursts is a planning problem, not a discipline problem. Five steps a Dallas–Fort Worth owner can take without hiring anyone, and the two numbers that show whether they worked.',
+      es: 'Publicar por rachas es un problema de planeación, no de disciplina. Cinco pasos que un dueño de Dallas–Fort Worth puede dar sin contratar a nadie, y los dos números que muestran si funcionaron.',
+    },
+    category: 'web-conversion',
+    publishedAt: '2026-12-24',
+    readingTime: { en: '5 min read', es: '5 min de lectura' },
+    coverGradient: 'from-primary/20 to-secondary/20',
+    coverVariant: 'checklist',
+    coverImage: postingBurstsCover,
+    coverAlt: {
+      en: 'A dense cluster of indigo vertical bars on the left, a long empty stretch, and one small orange bar standing alone on the right.',
+      es: 'Un grupo apretado de barras verticales índigo a la izquierda, un largo tramo vacío y una sola barra naranja pequeña a la derecha.',
+    },
+    author: 'hisbelis',
+    metaTitle: {
+      en: 'How Often Should a Dallas Business Post? | Astratta',
+      es: 'Cada cuánto publicar tu negocio en Dallas | Astratta',
+    },
+    metaDescription: {
+      en: 'Post five videos, then vanish for months? How a Dallas business sets a posting pace it can keep: five steps, one morning a month and two numbers to track.',
+      es: '¿Publicas cinco videos y desapareces por meses? Así fija un negocio en Dallas un ritmo que sí aguanta: cinco pasos, una mañana al mes y dos números a medir.',
+    },
+    body: {
+      en: [
+        {
+          kind: 'paragraph',
+          text: 'Owners in Dallas describe it almost the same way every time: “Sometimes I post several videos at once, and then months go by and I don’t put anything up.” The burst usually follows a slow week or a new idea. The silence follows a busy one.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'It keeps coming up in the audits we run for businesses across DFW. The posts themselves are often good. The calendar around them is empty.',
+        },
+        { kind: 'heading', text: 'What actually causes it' },
+        {
+          kind: 'paragraph',
+          text: 'Most owners blame their discipline. Look at how the work gets done and a different cause shows up. Each post starts from zero: think of an idea, film it, write the caption, publish, all on the same day and all by the person who also runs the business. **A routine that depends on a free afternoon stops the week you get busy.** For a healthy business, that is most weeks.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'The cost shows up when someone checks on you. A neighbor recommends you, the person opens your Instagram, and the last post is from four months ago. They can’t tell whether you are fully booked or closed. Some will ask. Others will open the next profile.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'You will also hear that the algorithm punishes you for disappearing. We can’t tell you how each platform weighs a gap. There is data on the pattern, though: Buffer, which sells a scheduling tool, studied more than 100,000 of its users over 26 weeks and reported about five times more engagement per post for the most consistent ones. That is a correlation, not a promise, but it points the same way.',
+        },
+        { kind: 'heading', text: '1. Find your real gap' },
+        {
+          kind: 'paragraph',
+          text: 'Open your profile and write down the dates of your last 20 posts, nothing else. Then count the days between each one and the next, and circle the longest stretch. **That longest gap is your starting number, and it is usually bigger than you remember.** Do it for the one network where your customers actually write to you. Leave the others for later.',
+        },
+        { kind: 'heading', text: '2. Set a floor you can keep in your worst week' },
+        {
+          kind: 'paragraph',
+          text: 'Don’t choose the number you would post in a good week. Choose the one you could keep with two people out sick and a full schedule. For many small businesses that is two posts a week. **Two posts every week for three months beat ten posts in one week and then silence.** You can go above the floor whenever you like. You don’t go below it.',
+        },
+        {
+          kind: 'image',
+          variant: 'clarity',
+          caption: 'The right pace is the one that survives your busiest week.',
+          src: postingBurstsSteadyFloor,
+          alt: 'A level indigo line of evenly spaced posts runs across a pale field, while a tall uneven orange wave rises above it and collapses.',
+        },
+        { kind: 'heading', text: '3. Pick four subjects and repeat them' },
+        {
+          kind: 'paragraph',
+          text: 'Running out of ideas is what turns a pause into a month. Replace ideas with four fixed subjects: a job you just finished, a question a customer asked this week, a step of your process nobody sees, and a person on your team. **You are not looking for new ideas; you are answering the same four prompts with new material.**',
+        },
+        {
+          kind: 'paragraph',
+          text: 'A flooring contractor could film a finished room, answer “how long does it take?”, show how the subfloor gets leveled and introduce the installer. That is two weeks of posts from one job site. If your feed is mostly finished products, our post on [why polished product photos don’t get shared](/blog/product-photos-no-reach-dallas) explains which of the four to start with.',
+        },
+        { kind: 'heading', text: '4. Make a month of posts in one sitting' },
+        {
+          kind: 'paragraph',
+          text: 'At two posts a week, a month is eight pieces. Block one morning, on a day when the work is visible, and film all eight: two for each subject, 20 to 40 seconds each, on your phone. Write the eight captions in the same sitting, while you still remember what each clip shows.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**One morning a month is easier to protect than thirty small decisions.** Put it on the calendar as an appointment, with the date for next month already set before you finish this one.',
+        },
+        { kind: 'heading', text: '5. Schedule all of it, and keep two in reserve' },
+        {
+          kind: 'paragraph',
+          text: 'Meta Business Suite is free and lets you schedule posts for Instagram and Facebook from one calendar, several weeks ahead. Load six of your eight pieces on fixed days. Keep the last two as a reserve, ones that don’t mention a date or a promotion, for the week when everything goes wrong.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**Scheduling separates the day you create from the day you publish, and that is what breaks the cycle.** You still need ten minutes a day to answer comments and messages. A calendar can publish for you; it can’t reply to a customer.',
+        },
+        { kind: 'heading', text: 'How to measure it' },
+        {
+          kind: 'paragraph',
+          text: 'Track two numbers. The first is the one you control: **your longest gap between posts, in days, counted once a month.** You read it straight off your own profile. At two posts a week, it should stay under five days.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'The second is the result: how many of your views come from people who don’t follow you. You need a professional account to see it. Open Insights from your Instagram profile, go to views, and look for the split between followers and non-followers. Write it down for the 30 days before you start and compare it at 60 and 90 days.',
+        },
+        {
+          kind: 'image',
+          variant: 'insight',
+          caption: 'Measure the silence first. It is the part you can fix this month.',
+          src: postingBurstsClosingGap,
+          alt: 'Two groups of indigo dots separated by a wide space, with a row of small orange dots crossing it at even intervals.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'If the gap shrinks and views from non-followers don’t move after 90 days, the pace is no longer the problem. Look at what you are posting instead. That is useful to know, and you couldn’t have known it while posting in bursts.',
+        },
+        { kind: 'heading', text: 'What not to do' },
+        {
+          kind: 'paragraph',
+          text: '**Don’t come back with an apology post.** “Sorry we’ve been away” points out a gap most people hadn’t noticed. Post a finished job and carry on. Don’t publish all eight pieces in the first week either; that is the same burst with better planning.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Don’t open a new network until you have kept the floor on one for three months. And don’t fill empty days with generic holiday graphics. They keep the calendar full and tell a customer nothing about your work.',
+        },
+        {
+          kind: 'quote',
+          text: 'Your customers don’t need you to post every day. They need to see that you are still open.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Start with step one today; it takes ten minutes and a sheet of paper. If you suspect the silence on social is only one of several leaks, the free [Growth Score](/growth-score) gives you a first read in 12 questions and four minutes. If you want a person to review your profiles, your website and the path a customer takes to reach you, the [Diagnostic](/diagnostic) costs $297, takes seven days and ends with a real deliverable you keep.',
+        },
+      ],
+      es: [
+        {
+          kind: 'paragraph',
+          text: 'En Dallas, los dueños lo cuentan casi igual: “A veces publico varios videos juntos, pero luego paso meses sin subir nada.” La racha suele llegar después de una semana floja o de una idea nueva. El silencio llega después de una semana llena.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Aparece una y otra vez en las auditorías que hacemos a negocios de todo DFW. Las publicaciones muchas veces son buenas. Lo que está vacío es el calendario que las rodea.',
+        },
+        { kind: 'heading', text: 'Qué lo causa de verdad' },
+        {
+          kind: 'paragraph',
+          text: 'Casi todos le echan la culpa a su disciplina. Pero mira cómo se hace el trabajo y aparece otra causa. Cada publicación empieza de cero: pensar la idea, grabar, escribir el texto y publicar, todo el mismo día y todo a cargo de la misma persona que lleva el negocio. **Una rutina que depende de tener una tarde libre se cae la semana en que te llenas de trabajo.** Y en un negocio sano, esas son casi todas.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'El costo aparece cuando alguien te busca para confirmar. Un vecino te recomienda, la persona abre tu Instagram y la última publicación es de hace cuatro meses. No sabe si estás lleno de trabajo o si cerraste. Algunos preguntan. Otros abren el perfil siguiente.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'También vas a oír que el algoritmo te castiga por desaparecer. No podemos decirte cuánto pesa una pausa en cada plataforma. Sí hay datos sobre el patrón: Buffer, que vende una herramienta para programar publicaciones, estudió a más de 100,000 de sus usuarios durante 26 semanas y reportó cerca de cinco veces más interacción por publicación entre los más constantes. Es una correlación, no una promesa, pero apunta hacia el mismo lado.',
+        },
+        { kind: 'heading', text: '1. Encuentra tu hueco real' },
+        {
+          kind: 'paragraph',
+          text: 'Abre tu perfil y anota las fechas de tus últimas 20 publicaciones, nada más. Luego cuenta los días entre una y otra, y encierra en un círculo el tramo más largo. **Ese hueco es tu punto de partida, y suele ser más grande de lo que recuerdas.** Hazlo solo en la red donde tus clientes de verdad te escriben. Las demás pueden esperar.',
+        },
+        { kind: 'heading', text: '2. Pon un mínimo que aguante tu peor semana' },
+        {
+          kind: 'paragraph',
+          text: 'No elijas lo que publicarías en una semana buena. Elige lo que podrías sostener con dos personas enfermas y la agenda llena. Para muchos negocios pequeños son dos publicaciones a la semana. **Dos por semana durante tres meses valen más que diez en una semana y después silencio.** Puedes pasar del mínimo cuando quieras. Lo que no puedes es bajar de ahí.',
+        },
+        {
+          kind: 'image',
+          variant: 'clarity',
+          caption: 'El ritmo correcto es el que sobrevive a tu semana más llena.',
+          src: postingBurstsSteadyFloor,
+          alt: 'Una línea índigo pareja, con puntos a la misma distancia, cruza un fondo claro mientras una ola naranja alta e irregular sube por encima y se desploma.',
+        },
+        { kind: 'heading', text: '3. Escoge cuatro temas y repítelos' },
+        {
+          kind: 'paragraph',
+          text: 'Quedarse sin ideas es lo que convierte una pausa en un mes. Cambia las ideas por cuatro temas fijos: un trabajo que acabas de terminar, una pregunta que te hizo un cliente esta semana, un paso de tu proceso que nadie ve y una persona de tu equipo. **No estás buscando ideas nuevas: estás respondiendo las mismas cuatro preguntas con material nuevo.**',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Un contratista de pisos puede grabar un cuarto terminado, responder “¿cuánto se tardan?”, mostrar cómo se nivela la base y presentar al instalador. Son dos semanas de publicaciones con una sola obra. Si tu perfil es casi todo producto terminado, en [por qué las fotos pulidas de producto no se comparten](/blog/product-photos-no-reach-dallas) te contamos por cuál de los cuatro empezar.',
+        },
+        { kind: 'heading', text: '4. Haz el mes completo en una sola sesión' },
+        {
+          kind: 'paragraph',
+          text: 'A dos por semana, un mes son ocho piezas. Aparta una mañana, un día en que el trabajo se vea, y graba las ocho: dos por cada tema, de 20 a 40 segundos, con tu teléfono. Escribe los ocho textos ahí mismo, mientras todavía te acuerdas de qué muestra cada video.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**Es más fácil proteger una mañana al mes que treinta decisiones pequeñas.** Ponla en el calendario como si fuera una cita, y deja fijada la fecha del mes siguiente antes de terminar esta.',
+        },
+        { kind: 'heading', text: '5. Prográmalo todo y guarda dos de reserva' },
+        {
+          kind: 'paragraph',
+          text: 'Meta Business Suite es gratis y te deja programar publicaciones de Instagram y Facebook desde un solo calendario, con varias semanas de anticipación. Carga seis de las ocho piezas en días fijos. Guarda las otras dos de reserva, que no mencionen fechas ni promociones, para la semana en que todo salga mal.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**Programar separa el día en que creas del día en que publicas, y eso es lo que rompe el ciclo.** Igual vas a necesitar diez minutos al día para responder comentarios y mensajes. El calendario puede publicar por ti, pero no puede contestarle a un cliente.',
+        },
+        { kind: 'heading', text: 'Cómo se mide' },
+        {
+          kind: 'paragraph',
+          text: 'Sigue dos números. El primero depende solo de ti: **tu hueco más largo entre publicaciones, en días, contado una vez al mes.** Lo ves directo en tu propio perfil. A dos publicaciones por semana, debería quedarse por debajo de cinco días.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'El segundo es el resultado: cuántas de tus visualizaciones vienen de gente que no te sigue. Para verlo necesitas una cuenta profesional. Abre las estadísticas desde tu perfil de Instagram, entra en visualizaciones y busca la división entre seguidores y no seguidores. Anota el dato de los 30 días antes de empezar y compáralo a los 60 y a los 90.',
+        },
+        {
+          kind: 'image',
+          variant: 'insight',
+          caption: 'Mide primero el silencio. Es la parte que puedes arreglar este mes.',
+          src: postingBurstsClosingGap,
+          alt: 'Dos grupos de puntos índigo separados por un espacio ancho, y una fila de puntos naranjas pequeños que lo cruza a intervalos iguales.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Si el hueco se achica y las visualizaciones de no seguidores siguen igual después de 90 días, el problema ya no es el ritmo. Revisa entonces qué estás publicando. Es bueno saberlo, y publicando por rachas nunca te habrías enterado.',
+        },
+        { kind: 'heading', text: 'Qué no hacer' },
+        {
+          kind: 'paragraph',
+          text: '**No vuelvas con una publicación de disculpa.** “Perdón por la ausencia” señala un hueco que casi nadie había notado. Sube un trabajo terminado y sigue. Tampoco publiques las ocho piezas la primera semana: es la misma racha, solo que mejor planeada.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'No abras otra red hasta haber sostenido el mínimo en una durante tres meses. Y no rellenes los días vacíos con gráficos genéricos de días festivos. Llenan el calendario y no le dicen nada al cliente sobre tu trabajo.',
+        },
+        {
+          kind: 'quote',
+          text: 'Tus clientes no necesitan que publiques todos los días. Necesitan ver que sigues abierto.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Empieza hoy por el paso uno: son diez minutos y una hoja de papel. Si sospechas que el silencio en redes es solo una de varias fugas, el [Growth Score](/growth-score) es gratis y te da una primera lectura en 12 preguntas y cuatro minutos. Si quieres que una persona revise tus perfiles, tu sitio web y el camino que recorre un cliente para llegar a ti, el [Diagnóstico](/diagnostic) cuesta $297, dura siete días y termina con un entregable real que se queda contigo.',
         },
       ],
     },
