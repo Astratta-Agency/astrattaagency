@@ -117,6 +117,9 @@ import bilingualSiteQueryCount from '@/assets/blog/bilingual-customers-one-langu
 import productPhotosCover from '@/assets/blog/product-photos-no-reach-dallas-cover.webp'
 import productPhotosStillCatalog from '@/assets/blog/product-photos-no-reach-dallas-still-catalog.webp'
 import productPhotosShareRipple from '@/assets/blog/product-photos-no-reach-dallas-share-ripple.webp'
+import sitePhotosCover from '@/assets/blog/google-ads-website-photos-dallas-cover.webp'
+import sitePhotosBorrowed from '@/assets/blog/google-ads-website-photos-dallas-borrowed-frames.webp'
+import sitePhotosGate from '@/assets/blog/google-ads-website-photos-dallas-campaign-gate.webp'
 export type AuthorId = keyof typeof AUTHORS
 
 export type ResolvedAuthor = { name: string; role: string }
@@ -5739,6 +5742,244 @@ export const BLOG_POSTS: BlogPostSource[] = [
         {
           kind: 'paragraph',
           text: 'Si tienes un [restaurante](/industries/restaurants) o cualquier negocio donde el trabajo pasa frente a ti, empieza esta semana con el paso uno. Si quieres saber dónde más está perdiendo gente tu presencia en internet, el [Growth Score](/growth-score) es gratis: 12 preguntas, cuatro minutos. Si quieres que una persona revise tus redes, tu sitio web y tu perfil de Google y te diga qué arreglar primero, el [Diagnóstico](/diagnostic) cuesta $297, dura siete días y es una revisión humana con un entregable real.',
+        },
+      ],
+    },
+  },
+  {
+    slug: { en: 'google-ads-website-photos-dallas', es: 'fotos-de-tu-sitio-en-google-ads-dallas' },
+    title: {
+      en: 'Google Ads can now turn your website photos into ads. What Dallas owners should check first',
+      es: 'Google Ads ya puede convertir las fotos de tu sitio en anuncios: qué revisar primero en Dallas',
+    },
+    excerpt: {
+      en: 'Since December 4, new Performance Max campaigns pull images from your website by default. For a Dallas–Fort Worth business, the question is simple: would you pay to show every photo on that page?',
+      es: 'Desde el 4 de diciembre, las campañas nuevas de Performance Max toman imágenes de tu sitio web por defecto. Para un negocio en Dallas–Fort Worth la pregunta es sencilla: ¿pagarías por mostrar cada foto que tienes ahí?',
+    },
+    category: 'digital-marketing',
+    publishedAt: '2026-12-29',
+    readingTime: { en: '5 min read', es: '5 min de lectura' },
+    coverGradient: 'from-primary/20 to-secondary/20',
+    coverVariant: 'insight',
+    coverImage: sitePhotosCover,
+    coverAlt: {
+      en: 'A wall of pale empty picture frames, with one glowing orange frame lifting off the wall and drifting through an open indigo doorway.',
+      es: 'Una pared de marcos vacíos en tonos claros, con un solo marco naranja encendido que se despega y sale flotando por una puerta índigo abierta.',
+    },
+    author: 'hisbelis',
+    metaTitle: {
+      en: 'Google Ads Uses Your Website Photos: Dallas | Astratta',
+      es: 'Google Ads usa las fotos de tu sitio: Dallas | Astratta',
+    },
+    metaDescription: {
+      en: 'New Performance Max campaigns now pull photos from your website by default. What a Dallas business should check this week before an old photo becomes an ad.',
+      es: 'Las campañas nuevas de Performance Max ya toman fotos de tu sitio por defecto. Qué revisar esta semana en Dallas antes de que una foto vieja sea un anuncio.',
+    },
+    body: {
+      en: [
+        {
+          kind: 'paragraph',
+          text: 'If you start a Google Ads campaign for your Dallas business in January, Google may pick some of the pictures for you, and it will pick them from your website. Since December 4, 2026, every newly created Performance Max campaign has image extraction turned on by default, according to the [Google Ads Developer Blog](https://ads-developers.googleblog.com/2026/10/upcoming-changes-to-image-extraction-in.html).',
+        },
+        {
+          kind: 'paragraph',
+          text: 'The detail that catches people is in the same announcement: the new default applies even if you had already turned dynamic images off for the whole account. The old account-wide “no” does not carry over. You now have to say no inside each new campaign.',
+        },
+        { kind: 'heading', text: 'Why it matters in Dallas–Fort Worth' },
+        {
+          kind: 'paragraph',
+          text: 'January is when a lot of owners restart. A remodeler in Plano opens a campaign for spring kitchens. A med spa in Uptown wants to fill the slow weeks. Performance Max is an easy place to land, because one campaign can run across Search, YouTube, Maps, Gmail and Display.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Now think about what is really on the website that campaign points to. A stock photo of a smiling couple from the original template. A crew picture with two people who left last year. A finished kitchen that a supplier sent over and your team never built. **A photo that was harmless on a page nobody studied becomes a promise once you pay to put it in front of strangers.**',
+        },
+        {
+          kind: 'paragraph',
+          text: 'There is a good side. If your site has clear, real photos of your own work, this setting puts them to use without anyone building an ad by hand. The same switch helps the business with honest photos and embarrasses the one with borrowed ones.',
+        },
+        {
+          kind: 'image',
+          variant: 'proof',
+          caption: 'The setting treats every photo on the page as yours. Only you know which ones really are.',
+          src: sitePhotosBorrowed,
+          alt: 'A row of five rounded frames where four are only dashed indigo outlines and one is solid orange and casts a shadow.',
+        },
+        { kind: 'heading', text: 'What to do this week' },
+        {
+          kind: 'paragraph',
+          text: 'Four steps, in order. The first three need a phone, a notepad and the person who knows which photos are real.',
+        },
+        { kind: 'heading', text: '1. Find out if you have a campaign from December 4 or later' },
+        {
+          kind: 'paragraph',
+          text: 'Open Google Ads and look at your Performance Max campaigns. If someone else runs your ads, send them this: “Have we created any Performance Max campaign since December 4, and are landing page images on or off in it?” **The date the campaign was created tells you where to look first.**',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Google’s announcement is about new campaigns, so an older one should not have changed because of it. Older campaigns can still have the option on from before, though. Checking takes a minute, so check them all.',
+        },
+        { kind: 'heading', text: '2. Walk your landing page and sort every photo' },
+        {
+          kind: 'paragraph',
+          text: 'Open the exact page your ads send people to, on your phone, and scroll to the bottom. Put each photo in one of three groups. Ours and current: your work, your place, your team today. Ours but old: a former employee, a dish you dropped, a van with the previous logo. Not ours: stock, supplier or manufacturer pictures.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**Ask one question of each photo: would I pay to show this to someone who has never heard of us?** If the answer is no, it does not belong in an ad, and it probably does not belong on the page either.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Be stricter with people. A client who agreed to appear on your website did not necessarily agree to appear in your advertising. For a [med spa](/industries/med-spa) with before-and-after photos, or any business that shows customers’ faces or homes, go back to what that person signed. If you cannot find it, take the photo out until you can.',
+        },
+        { kind: 'heading', text: '3. Replace the weak photos before you touch the switch' },
+        {
+          kind: 'paragraph',
+          text: 'Take five new pictures this week: one finished job, one of the work in progress, one of the team as it is now, one of the front of the business, and one close detail that shows quality. A recent phone and daylight are enough. Wipe the lens, stand closer than feels natural, and keep text and logos off the image.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**Turning the setting off protects your ads; better photos fix the page the ad leads to.** The person who clicks still lands there. If the ad shows a real kitchen and the page shows a stock one, you paid for the click and lost the trust in the same second.',
+        },
+        { kind: 'heading', text: '4. Decide on or off, campaign by campaign' },
+        {
+          kind: 'paragraph',
+          text: 'In an existing campaign, Google’s [help page](https://support.google.com/google-ads/answer/16189810) places the control in the campaign settings, under Asset optimization, then Images, in a box called “Landing page images.” In a new campaign, it shows up while you are choosing the settings. Menus move, so if yours looks different, search for that name.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Leave it on if every photo landed in the first group. Turn it off if you found old or borrowed ones and cannot replace them yet. **Upload your own best photos either way, so the campaign has good material to work with.** Then write the decision and the date somewhere your team can see it, because the next campaign will start with the setting on again.',
+        },
+        {
+          kind: 'image',
+          variant: 'checklist',
+          caption: 'The account-wide “no” is gone. Now the decision is made at every new campaign.',
+          src: sitePhotosGate,
+          alt: 'A thin indigo path crossed by a small half-closed gate with an orange latch, with one tile passing through and the others waiting behind.',
+        },
+        {
+          kind: 'quote',
+          text: 'Before Google shows your photos to all of Dallas, look at them the way a stranger would.',
+        },
+        { kind: 'heading', text: 'What to ignore' },
+        {
+          kind: 'paragraph',
+          text: 'Ignore the advice to switch off every automatic feature on principle. An owner with twenty honest project photos gains something here. **The setting is not the problem; not knowing what it will find is.**',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Ignore anyone who says you need a professional shoot before you can advertise. Good photography helps, and it can come later. A true photo from this month beats a perfect one of a kitchen you did not build.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'And do not judge this by how the ads look. Judge it by the calls and bookings that come from the campaign. In October we covered the same pattern with offers, when [Google Ads began pulling deals off websites](/blog/google-ads-auto-promotions-dallas). Your page is now raw material for your ads, so the page has to be right first.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'If the photo check turned up more than photos, the [Growth Score](/growth-score) is a free first look: 12 questions, four minutes. If the whole site is still running on template pictures, that is the kind of problem [Foundation](/foundation) is built to solve. And if you want a person to go through your website, your profiles and your ads before you spend in January, the [Diagnostic](/diagnostic) is $297: seven days, done by a human, with a real deliverable at the end.',
+        },
+      ],
+      es: [
+        {
+          kind: 'paragraph',
+          text: 'Si en enero abres una campaña de Google Ads para tu negocio en Dallas, es posible que Google elija parte de las fotos, y las va a sacar de tu propio sitio web. Desde el 4 de diciembre de 2026, toda campaña nueva de Performance Max nace con la extracción de imágenes encendida, según el [blog de desarrolladores de Google Ads](https://ads-developers.googleblog.com/2026/10/upcoming-changes-to-image-extraction-in.html).',
+        },
+        {
+          kind: 'paragraph',
+          text: 'El detalle que agarra a muchos por sorpresa viene en ese mismo anuncio: aplica aunque ya hubieras apagado las imágenes dinámicas para toda la cuenta. Aquel “no” general ya no cubre lo nuevo. Ahora hay que decirlo dentro de cada campaña que se crea.',
+        },
+        { kind: 'heading', text: 'Por qué importa en Dallas–Fort Worth' },
+        {
+          kind: 'paragraph',
+          text: 'Enero es el mes en que muchos dueños vuelven a arrancar. El que remodela en Plano quiere llenar la primavera de cocinas. El med spa de Uptown necesita mover las semanas flojas. Y Performance Max es una entrada cómoda, porque una sola campaña sale en el buscador, YouTube, Maps, Gmail y la red de Display.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Ahora piensa en lo que de verdad hay en la página a la que mandas esa campaña. La pareja sonriente que venía con la plantilla. La foto del equipo con dos personas que ya no trabajan contigo. Una cocina preciosa que te pasó el proveedor y que tu gente nunca instaló. **Una foto que no molestaba a nadie en tu página se vuelve una promesa cuando pagas para enseñársela a desconocidos.**',
+        },
+        {
+          kind: 'paragraph',
+          text: 'También tiene su lado bueno. Si tu sitio muestra trabajos tuyos, reales y bien fotografiados, esta función los aprovecha sin que nadie arme el anuncio a mano. El mismo botón le sirve al que tiene fotos honestas y deja mal parado al que las tiene prestadas.',
+        },
+        {
+          kind: 'image',
+          variant: 'proof',
+          caption: 'Para esta función, toda foto de la página es tuya. Cuáles lo son de verdad, solo lo sabes tú.',
+          src: sitePhotosBorrowed,
+          alt: 'Una fila de cinco marcos redondeados: cuatro son apenas contornos índigo punteados y uno es naranja sólido y proyecta sombra.',
+        },
+        { kind: 'heading', text: 'Qué hacer esta semana' },
+        {
+          kind: 'paragraph',
+          text: 'Cuatro pasos, en este orden. Para los tres primeros basta con un teléfono, una libreta y la persona que sabe cuáles fotos son reales.',
+        },
+        { kind: 'heading', text: '1. Averigua si tienes una campaña creada desde el 4 de diciembre' },
+        {
+          kind: 'paragraph',
+          text: 'Entra a Google Ads y revisa tus campañas de Performance Max. Si te las maneja otra persona, mándale este mensaje: “¿Hemos creado alguna campaña de Performance Max desde el 4 de diciembre? ¿Tiene encendidas o apagadas las imágenes de la página de destino?”. **La fecha de creación te dice por dónde empezar.**',
+        },
+        {
+          kind: 'paragraph',
+          text: 'El anuncio de Google habla de campañas nuevas, así que una anterior no debería haber cambiado por esto. Pero puede traer la opción encendida desde antes. Revisarla toma un minuto; revísalas todas.',
+        },
+        { kind: 'heading', text: '2. Recorre tu página y clasifica cada foto' },
+        {
+          kind: 'paragraph',
+          text: 'Abre en el teléfono la página exacta a la que llegan tus anuncios y baja hasta el final. Separa las fotos en tres grupos. Nuestras y vigentes: tu trabajo, tu local, tu equipo de hoy. Nuestras pero viejas: el empleado que se fue, el plato que ya no sirves, la camioneta con el logo anterior. Ajenas: las de banco de imágenes, las del proveedor, las del fabricante.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**Hazle a cada una la misma pregunta: ¿pagaría por enseñársela a alguien que nunca ha oído de nosotros?** Si la respuesta es no, esa foto no va en un anuncio, y seguramente tampoco debería seguir en la página.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Con las personas, sé más estricto. Que un cliente aceptara salir en tu sitio no significa que aceptara salir en tu publicidad. Si tienes un [med spa](/industries/med-spa) con fotos de antes y después, o si muestras la cara o la casa de tus clientes, busca lo que firmó cada uno. Si no lo encuentras, baja la foto hasta que aparezca.',
+        },
+        { kind: 'heading', text: '3. Cambia las fotos flojas antes de tocar el botón' },
+        {
+          kind: 'paragraph',
+          text: 'Toma cinco fotos nuevas esta semana: un trabajo terminado, uno en proceso, el equipo tal como está hoy, la fachada y un detalle de cerca donde se note la calidad. Con un teléfono reciente y luz de día alcanza. Limpia el lente, acércate más de lo que te parezca normal y no le pongas texto ni logo encima.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**Apagar la función protege tus anuncios; mejorar las fotos arregla la página a la que llegan.** Quien hace clic termina ahí de todos modos. Si el anuncio enseña una cocina real y la página una de catálogo, pagaste el clic y perdiste la confianza en el mismo segundo.',
+        },
+        { kind: 'heading', text: '4. Decide campaña por campaña' },
+        {
+          kind: 'paragraph',
+          text: 'En una campaña que ya existe, la [ayuda de Google](https://support.google.com/google-ads/answer/16189810) ubica el control en la configuración de la campaña, en la optimización de recursos, dentro de Imágenes: es la casilla de imágenes de la página de destino (“Landing page images” en inglés). En una nueva, aparece mientras eliges la configuración. Los menús cambian de lugar; si el tuyo se ve distinto, busca ese nombre.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Déjala encendida si todas tus fotos cayeron en el primer grupo. Apágala si encontraste viejas o ajenas y todavía no puedes cambiarlas. **En los dos casos, sube tú mismo tus mejores fotos, para que la campaña tenga buen material.** Y anota la decisión con fecha donde la vea tu equipo, porque la próxima campaña va a nacer otra vez con la función encendida.',
+        },
+        {
+          kind: 'image',
+          variant: 'checklist',
+          caption: 'El “no” para toda la cuenta ya no alcanza. Ahora se decide en cada campaña nueva.',
+          src: sitePhotosGate,
+          alt: 'Un camino índigo delgado cruzado por una pequeña puerta entreabierta con seguro naranja; una ficha pasa y las demás esperan detrás.',
+        },
+        {
+          kind: 'quote',
+          text: 'Antes de que Google le enseñe tus fotos a todo Dallas, míralas como las vería un desconocido.',
+        },
+        { kind: 'heading', text: 'Qué ignorar' },
+        {
+          kind: 'paragraph',
+          text: 'Ignora el consejo de apagar todo lo automático por principio. Un dueño con veinte fotos honestas de sus proyectos aquí sale ganando. **El problema no es la función, es no saber qué va a encontrar.**',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Ignora a quien te diga que sin sesión profesional no puedes anunciarte. Una buena sesión ayuda, y puede venir después. Vale más una foto verdadera de este mes que una perfecta de una cocina que no hiciste.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Y no juzgues el resultado por lo bonito que se vea el anuncio, sino por las llamadas y las citas que deje la campaña. En octubre contamos algo parecido con las ofertas, cuando [Google Ads empezó a sacar promociones de los sitios web](/blog/google-ads-auto-promotions-dallas). Tu página ya es materia prima de tus anuncios; primero tiene que estar bien la página.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Si al revisar las fotos encontraste más cosas fuera de lugar, el [Growth Score](/growth-score) es una primera mirada gratis: 12 preguntas, cuatro minutos. Si el sitio entero sigue viviendo de fotos de plantilla, ese es el tipo de problema que resuelve [Foundation](/foundation). Y si quieres que una persona revise tu sitio, tus perfiles y tus anuncios antes de invertir en enero, el [Diagnóstico](/diagnostic) cuesta $297: siete días, hecho por un humano, con un entregable real al final.',
         },
       ],
     },

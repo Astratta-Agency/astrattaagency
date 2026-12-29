@@ -1,0 +1,15 @@
+{
+  "cover": {
+    "concept": "A wall of quiet, pale empty picture frames in soft grey, with one single frame glowing accent orange as it lifts off the wall by itself and drifts through an open muted-indigo doorway into bright open space, leaving a faint blank outline where it used to hang."
+  },
+  "inline": [
+    {
+      "name": "borrowed-frames",
+      "concept": "A neat row of five identical pale rounded frames on a clean surface; four are hollow with only a thin dashed muted-indigo outline, as if on loan, and only one is solid, weighty and accent orange, casting a real shadow, clearly the only one that belongs here."
+    },
+    {
+      "name": "campaign-gate",
+      "concept": "A thin muted-indigo path running between a cluster of small pale tiles and a wide open field, crossed by one small simple gate with a single accent-orange latch, half closed, so that only one chosen tile is passing through while the others wait calmly behind it."
+    }
+  ]
+}
