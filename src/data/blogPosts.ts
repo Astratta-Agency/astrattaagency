@@ -117,6 +117,9 @@ import bilingualSiteQueryCount from '@/assets/blog/bilingual-customers-one-langu
 import productPhotosCover from '@/assets/blog/product-photos-no-reach-dallas-cover.webp'
 import productPhotosStillCatalog from '@/assets/blog/product-photos-no-reach-dallas-still-catalog.webp'
 import productPhotosShareRipple from '@/assets/blog/product-photos-no-reach-dallas-share-ripple.webp'
+import menuPdfCover from '@/assets/blog/restaurant-menu-pdf-dallas-cover.webp'
+import menuPdfTinyWindow from '@/assets/blog/restaurant-menu-pdf-dallas-tiny-window.webp'
+import menuPdfOneSource from '@/assets/blog/restaurant-menu-pdf-dallas-one-source.webp'
 export type AuthorId = keyof typeof AUTHORS
 
 export type ResolvedAuthor = { name: string; role: string }
@@ -5739,6 +5742,254 @@ export const BLOG_POSTS: BlogPostSource[] = [
         {
           kind: 'paragraph',
           text: 'Si tienes un [restaurante](/industries/restaurants) o cualquier negocio donde el trabajo pasa frente a ti, empieza esta semana con el paso uno. Si quieres saber dónde más está perdiendo gente tu presencia en internet, el [Growth Score](/growth-score) es gratis: 12 preguntas, cuatro minutos. Si quieres que una persona revise tus redes, tu sitio web y tu perfil de Google y te diga qué arreglar primero, el [Diagnóstico](/diagnostic) cuesta $297, dura siete días y es una revisión humana con un entregable real.',
+        },
+      ],
+    },
+  },
+  {
+    slug: { en: 'restaurant-menu-pdf-dallas', es: 'menu-en-pdf-restaurante-dallas' },
+    title: {
+      en: 'Your Dallas restaurant’s menu is a PDF, and hungry customers give up on it',
+      es: 'El menú de tu restaurante en Dallas es un PDF, y el cliente con hambre se rinde',
+    },
+    excerpt: {
+      en: 'People open your menu on a phone, pinch, zoom and leave. Five steps a Dallas–Fort Worth restaurant owner can take without hiring anyone to turn a PDF or a photo into a menu people can read and order from.',
+      es: 'La gente abre tu menú en el teléfono, hace zoom y se va. Cinco pasos para que un dueño de restaurante en Dallas–Fort Worth convierta, sin contratar a nadie, un PDF o una foto en un menú que se lee y desde el que se pide.',
+    },
+    category: 'web-conversion',
+    publishedAt: '2026-12-31',
+    readingTime: { en: '6 min read', es: '6 min de lectura' },
+    coverGradient: 'from-primary/20 to-secondary/20',
+    coverVariant: 'clarity',
+    coverImage: menuPdfCover,
+    coverAlt: {
+      en: 'A large folded sheet of fine lines seen through a small rounded opening; one line slips out and becomes a clear orange path running to the edge.',
+      es: 'Una hoja grande y doblada, de líneas finas, vista a través de una abertura pequeña y redondeada; una línea sale y se convierte en un camino naranja claro que llega hasta el borde.',
+    },
+    author: 'hisbelis',
+    metaTitle: {
+      en: 'Restaurant Menu as a PDF? A Dallas Fix | Astratta',
+      es: 'Menú en PDF: arreglo para Dallas | Astratta',
+    },
+    metaDescription: {
+      en: 'Is your Dallas restaurant menu a PDF or a photo? Five steps to turn it into a page people can read on a phone, with no agency, and how to measure the orders.',
+      es: '¿El menú de tu restaurante en Dallas es un PDF o una foto? Cinco pasos para volverlo una página que se lee en el teléfono, sin agencia, y cómo medir pedidos.',
+    },
+    body: {
+      en: [
+        {
+          kind: 'paragraph',
+          text: 'It sounds like this: “People visit my website, but they leave without calling or ordering.” If you run a restaurant in Dallas or anywhere in DFW, pick up your phone, open your own site and tap Menu. If a PDF opens, or a photo of the printed menu, you may be looking at the reason.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'A missing or unreadable menu is easy to overlook because you know yours by heart. We found the gap in one of our own audits of a local restaurant: no proper menu built into its online presence. The food was never the problem. A stranger simply couldn’t check what was served and what it cost.',
+        },
+        { kind: 'heading', text: 'What actually causes it' },
+        {
+          kind: 'paragraph',
+          text: 'Your menu was designed for paper. It has columns, small type and decoration that work on a table at arm’s length. On a phone, that same page shrinks to the width of a hand, and the customer has to pinch, zoom and drag sideways to find one price.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**A PDF menu asks a hungry person to do work before they can choose.** The usability researchers at Nielsen Norman Group have made this case for two decades: their advice is not to use a PDF for content that should be a web page, because PDFs are sized for paper, load slowly and are hard to navigate on a small screen.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'A photo of the menu is worse. The words are locked inside an image, so a customer can’t search it, a phone can’t translate it cleanly, and a screen reader has nothing to read aloud. Search engines also have far less to work with than they would with plain text that says “arepas” next to a price.',
+        },
+        {
+          kind: 'image',
+          variant: 'clarity',
+          caption: 'The menu isn’t bad. It was made for a table, and it’s being read through a window the size of a hand.',
+          src: menuPdfTinyWindow,
+          alt: 'A wide field of very thin indigo lines behind a small rounded opening that reveals only a sliver of the pattern.',
+        },
+        { kind: 'heading', text: '1. Order from your own menu, on your phone' },
+        {
+          kind: 'paragraph',
+          text: 'Turn off the Wi-Fi, open a private tab and search for your restaurant the way a customer would. Find the menu, choose a main dish and a drink, and add up the price. Then hand the phone to someone who has never eaten there and watch them do the same, without helping.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Write down every moment they pinch, scroll sideways, wait or ask you something. **Every question they ask out loud is one a real customer would have answered by leaving.** That list is your to-do list for the next four steps.',
+        },
+        { kind: 'heading', text: '2. Type the menu out as plain text' },
+        {
+          kind: 'paragraph',
+          text: 'Open a blank document and type each section, dish and price. Give each dish one line that says what it is: “Reina pepiada: corn arepa filled with chicken and avocado.” Skip the poetry. Someone who has never tried your food needs to know what arrives on the plate.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Mark what people always ask about, such as spicy, vegetarian or contains nuts, but only where your kitchen can confirm it. **This document is now your master menu, and every other version gets copied from it.** If many of your customers speak Spanish, write both languages now, while you’re already here.',
+        },
+        { kind: 'heading', text: '3. Publish it as a page on your website' },
+        {
+          kind: 'paragraph',
+          text: 'In your website builder, create a page called Menu and paste the text in. Use a real heading for each section and a single column, with the price beside the dish. Put it in the main navigation and make the address simple, such as yoursite.com/menu.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Then add one button at the top and again at the bottom: Order online, Call or Get directions, whichever you want most. **A PDF ends at the last dish; a page can end at an order.** You can keep the PDF as a small “print version” link, but it should no longer be the main door.',
+        },
+        { kind: 'heading', text: '4. Load the same menu into your Google profile' },
+        {
+          kind: 'paragraph',
+          text: 'Many people will look at your Google listing before your site. Sign in with the account that manages the profile, search for your restaurant and choose Edit menu. Google’s menu editor lets you add sections and items one by one. It is only for food and drink businesses, and Google says changes can take 24 to 48 hours to appear.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'If your profile has a menu link, point it at your new page, not at the old PDF. **Google, your website and the paper on the table should all show the same price.** If the website field itself is empty, fix that first with our guide to [the missing website link](/blog/gbp-missing-website-link-dallas).',
+        },
+        {
+          kind: 'image',
+          variant: 'checklist',
+          caption: 'One master menu, copied everywhere. When a price changes, it changes once.',
+          src: menuPdfOneSource,
+          alt: 'One orange circle connected by three clean lines to three identical, evenly spaced indigo circles.',
+        },
+        { kind: 'heading', text: '5. Give the menu an owner and a date' },
+        {
+          kind: 'paragraph',
+          text: 'Menus go wrong slowly: a dish disappears, a price goes up, and only the printed version gets corrected. Name one person who updates the master document first, then the website, then Google, then the delivery apps, always in that order.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Put a fifteen-minute check on the calendar for the first of each month. **An outdated price online turns into an argument at the register.** The start of a new year, when many kitchens review their prices anyway, is a good day for the first one.',
+        },
+        { kind: 'heading', text: 'How to measure it' },
+        {
+          kind: 'paragraph',
+          text: 'The number that matters is how many people go from the menu to an order. If you order through an outside platform, open Google Analytics 4, go to Reports, then Engagement, then Events, and look at the event called click. With enhanced measurement on, it records taps on links that leave your site, including your order button.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Before you change anything, write down the last 30 days: order clicks, plus the file_download event, which counts people opening the PDF. Compare again 30 days after the new page goes live. **Order clicks divided by menu views is your score, and a PDF could never show it to you,** because Analytics can’t see what happens inside the file.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'No online ordering? Use the calls and direction requests in the Performance section of your Google Business Profile, over the same two periods. Compare similar weeks, since a holiday week will distort either number.',
+        },
+        { kind: 'heading', text: 'What not to do' },
+        {
+          kind: 'paragraph',
+          text: 'Don’t swap the PDF for a prettier PDF; **the problem is the format, not the design.** Don’t remove the prices to avoid comparison, because [hiding the number costs you customers too](/blog/call-for-price-lost-leads-dallas). Don’t rely only on a delivery app’s menu, where your dishes sit beside your competitors’. And don’t put a pop-up in front of the menu page.',
+        },
+        {
+          kind: 'quote',
+          text: 'Nobody pinches and zooms their way to dinner. They open the next restaurant.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Start with step one today; it takes ten minutes and costs nothing. If you want to see how we think about [restaurants](/industries/restaurants), that page is a good next read, and the [Growth Score](/growth-score) is a free check of 12 questions in four minutes. If you want a person to review your menu, your website and your Google profile together and tell you what to fix first, the [Diagnostic](/diagnostic) is a $297, seven-day human review with a real deliverable.',
+        },
+      ],
+      es: [
+        {
+          kind: 'paragraph',
+          text: 'Suena así: “La gente visita mi sitio web, pero se sale sin llamar ni pedir.” Si tienes un restaurante en Dallas o en cualquier parte de DFW, toma tu teléfono, abre tu propio sitio y toca Menú. Si se abre un PDF, o una foto del menú impreso, puede que ya tengas la razón enfrente.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Un menú que falta o que no se lee es fácil de pasar por alto, porque tú te sabes el tuyo de memoria. Lo encontramos en una de nuestras propias auditorías a un restaurante local: no tenía un menú formal integrado en su presencia en internet. La comida nunca fue el problema. Un desconocido no podía ver qué se servía ni cuánto costaba.',
+        },
+        { kind: 'heading', text: 'Qué lo causa de verdad' },
+        {
+          kind: 'paragraph',
+          text: 'Tu menú se diseñó para papel. Tiene columnas, letra pequeña y adornos que funcionan sobre la mesa. En un teléfono, esa misma hoja se encoge al ancho de una mano, y el cliente tiene que ampliar, mover y arrastrar de lado a lado para encontrar un precio.',
+        },
+        {
+          kind: 'paragraph',
+          text: '**Un menú en PDF le pide trabajo a una persona con hambre antes de dejarla elegir.** Los investigadores de usabilidad de Nielsen Norman Group llevan dos décadas diciéndolo: recomiendan no usar un PDF para contenido que debería ser una página web, porque está hecho a la medida del papel, carga lento y cuesta navegarlo en una pantalla chica.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'La foto del menú es peor. Las palabras quedan encerradas en una imagen: el cliente no puede buscar en ella, el teléfono no la traduce bien y un lector de pantalla no tiene nada que leer en voz alta. Los buscadores también tienen mucho menos con qué trabajar que con un texto que diga “arepas” al lado de un precio.',
+        },
+        {
+          kind: 'image',
+          variant: 'clarity',
+          caption: 'El menú no es malo. Se hizo para una mesa y lo están leyendo por una ventana del tamaño de una mano.',
+          src: menuPdfTinyWindow,
+          alt: 'Un campo ancho de líneas índigo muy finas detrás de una abertura pequeña y redondeada que solo deja ver una franja del patrón.',
+        },
+        { kind: 'heading', text: '1. Pide de tu propio menú, desde tu teléfono' },
+        {
+          kind: 'paragraph',
+          text: 'Apaga el Wi-Fi, abre una pestaña privada y busca tu restaurante como lo haría un cliente. Encuentra el menú, elige un plato y una bebida, y suma el precio. Después dale el teléfono a alguien que nunca haya comido ahí y mira cómo hace lo mismo, sin ayudarle.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Anota cada vez que amplía, arrastra de lado, espera o te pregunta algo. **Cada pregunta que te hace en voz alta es una que un cliente real habría resuelto yéndose.** Esa lista es tu lista de pendientes para los cuatro pasos que siguen.',
+        },
+        { kind: 'heading', text: '2. Escribe el menú como texto normal' },
+        {
+          kind: 'paragraph',
+          text: 'Abre un documento en blanco y escribe cada sección, cada plato y cada precio. Dale a cada plato una línea que diga qué es: “Reina pepiada: arepa rellena de pollo y aguacate.” Sin poesía. Quien nunca ha probado tu comida necesita saber qué le va a llegar a la mesa.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Marca lo que siempre te preguntan, como picante, vegetariano o contiene nueces, pero solo donde tu cocina lo pueda confirmar. **Ese documento es ahora tu menú maestro, y todas las demás versiones se copian de él.** Si atiendes a clientes en inglés y en español, escribe los dos idiomas de una vez.',
+        },
+        { kind: 'heading', text: '3. Publícalo como una página de tu sitio' },
+        {
+          kind: 'paragraph',
+          text: 'En tu creador de sitios web, haz una página llamada Menú y pega ahí el texto. Usa un título de verdad para cada sección y una sola columna, con el precio al lado del plato. Ponla en la navegación principal, con una dirección sencilla, como tusitio.com/menu.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Después agrega un botón arriba y otra vez al final: Pedir en línea, Llamar o Cómo llegar, el que más te interese. **Un PDF termina en el último plato; una página puede terminar en un pedido.** Puedes dejar el PDF como un enlace pequeño de “versión para imprimir”, pero ya no como la puerta principal.',
+        },
+        { kind: 'heading', text: '4. Carga el mismo menú en tu perfil de Google' },
+        {
+          kind: 'paragraph',
+          text: 'Mucha gente va a ver tu ficha de Google antes que tu sitio. Entra con la cuenta que administra el perfil, busca tu restaurante y elige Editar menú. El editor de menú de Google te deja agregar secciones y platos uno por uno. Es solo para negocios de comida y bebida, y Google dice que los cambios pueden tardar de 24 a 48 horas en verse.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Si tu perfil tiene un enlace de menú, apúntalo a tu página nueva, no al PDF viejo. **Google, tu sitio y el papel de la mesa tienen que mostrar el mismo precio.** Si el campo de sitio web está vacío, arregla eso primero con nuestra guía sobre [la ficha de Google sin sitio web](/blog/gbp-missing-website-link-dallas).',
+        },
+        {
+          kind: 'image',
+          variant: 'checklist',
+          caption: 'Un solo menú maestro, copiado en todas partes. Cuando cambia un precio, cambia una vez.',
+          src: menuPdfOneSource,
+          alt: 'Un círculo naranja unido por tres líneas limpias a tres círculos índigo idénticos y separados por igual.',
+        },
+        { kind: 'heading', text: '5. Ponle al menú un responsable y una fecha' },
+        {
+          kind: 'paragraph',
+          text: 'Los menús se dañan poco a poco: desaparece un plato, sube un precio y solo se corrige la versión impresa. Nombra a una persona que actualice primero el documento maestro, luego el sitio, luego Google y luego las apps de entrega, siempre en ese orden.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Pon en el calendario una revisión de quince minutos el primer día de cada mes. **Un precio viejo en internet termina en una discusión en la caja.** El comienzo del año, cuando muchas cocinas revisan sus precios de todos modos, es buen día para la primera.',
+        },
+        { kind: 'heading', text: 'Cómo se mide' },
+        {
+          kind: 'paragraph',
+          text: 'El número que importa es cuánta gente pasa del menú a un pedido. Si recibes pedidos por una plataforma externa, abre Google Analytics 4, ve a Informes, luego Interacción, luego Eventos, y busca el evento llamado click. Con la medición mejorada activada, registra los toques en enlaces que salen de tu sitio, incluido tu botón de pedir.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Antes de cambiar nada, anota los últimos 30 días: los clics para pedir y el evento file_download, que cuenta a quienes abren el PDF. Compara otra vez 30 días después de publicar la página. **Los clics para pedir divididos entre las vistas del menú son tu nota, y un PDF nunca te la iba a mostrar,** porque Analytics no ve lo que pasa dentro del archivo.',
+        },
+        {
+          kind: 'paragraph',
+          text: '¿No tienes pedidos en línea? Usa las llamadas y las solicitudes de cómo llegar en la sección Rendimiento de tu Perfil de Negocio de Google, en los mismos dos periodos. Compara semanas parecidas, porque una semana de fiestas distorsiona cualquiera de los dos números.',
+        },
+        { kind: 'heading', text: 'Qué no hacer' },
+        {
+          kind: 'paragraph',
+          text: 'No cambies el PDF por un PDF más bonito: **el problema es el formato, no el diseño.** No quites los precios para evitar que te comparen, porque [esconder el número también te cuesta clientes](/blog/call-for-price-lost-leads-dallas). No dependas solo del menú de una app de entrega, donde tus platos aparecen junto a los de tu competencia. Y no pongas una ventana emergente encima de la página del menú.',
+        },
+        {
+          kind: 'quote',
+          text: 'Nadie llega a la cena haciendo zoom. Abre el siguiente restaurante.',
+        },
+        {
+          kind: 'paragraph',
+          text: 'Empieza hoy con el paso uno: toma diez minutos y no cuesta nada. Si quieres ver cómo pensamos los [restaurantes](/industries/restaurants), esa página es una buena siguiente lectura, y el [Growth Score](/growth-score) es una revisión gratis de 12 preguntas en cuatro minutos. Si quieres que una persona revise juntos tu menú, tu sitio web y tu perfil de Google y te diga qué arreglar primero, el [Diagnóstico](/diagnostic) cuesta $297, dura siete días y es una revisión humana con un entregable real.',
         },
       ],
     },
